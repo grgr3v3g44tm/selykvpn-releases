@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T13:03:40.791Z",
+  "updatedAt": "2026-12-08T13:03:44.006Z",
   "android": {
     "versionCode": 20109,
     "versionName": "2.1.9",
     "url": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.9-universal.apk?v=20109",
     "apkUrl": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.9-arm64-v8a.apk?v=20109",
-    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-android/releases/download/v2.1.9/selykvpn-2.1.9-universal.apk",
+    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-android/releases/download/android-v2.1.9/selykvpn-2.1.9-universal.apk",
     "abiUrls": {
       "arm64-v8a": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.9-arm64-v8a.apk?v=20109",
       "armeabi-v7a": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.9-armeabi-v7a.apk?v=20109",
@@ -18,7 +18,7 @@
       "armeabi-v7a": "d576637c4df12f4f160380eea26c39aa92b5ac405959e1ab747755e3ed90dfe2",
       "x86_64": "69d0a328af7d9362fd03b9ce91ce24b59e15a0931795eb4e0d9f5e4d9d516ebb"
     },
-    "changelog": "Обновление 2.1.9 для Android."
+    "changelog": "Обновление 2.1.9 для Android: исправлена загрузка APK и баз geoip/geosite без обрыва на 60с, принудительно отключён журнал подключений и исправлена ротация vkturn.log."
   },
   "macos": {
     "versionCode": 23,
