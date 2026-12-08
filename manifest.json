@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T12:49:28.722Z",
+  "updatedAt": "2026-12-08T13:03:35.934Z",
   "android": {
     "versionCode": 20109,
     "versionName": "2.1.9",
@@ -34,6 +34,6 @@
     "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.11.exe?v=23",
     "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-windows/releases/download/windows-v1.5.11/SelykVPN-Setup-1.5.11.exe",
     "sha256": "d06e5d7b1fea1f3a2de902012c98aee38e01707a071b38bacb9fb65bfa75f85e",
-    "changelog": "Обновление 1.5.11 для Windows 10/11 (x64)."
+    "changelog": "Обновление 1.5.11 для Windows 10/11 (x64): снижена нагрузка на диск от логов, принудительно отключён журнал подключений и добавлено резервное обновление через manifest.json."
   }
 }
