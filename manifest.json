@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T13:03:35.934Z",
+  "updatedAt": "2026-12-08T13:03:40.791Z",
   "android": {
     "versionCode": 20109,
     "versionName": "2.1.9",
@@ -26,7 +26,7 @@
     "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.11.pkg?v=23",
     "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/macos-v1.5.11/SelykVPN-Setup-1.5.11.pkg",
     "sha256": "c24da4d86727801710d2b08f47f70ee839bb8e83c219cd2fea5a459df5b1b7de",
-    "changelog": "Обновление 1.5.11 для macOS (Universal: Apple Silicon и Intel)."
+    "changelog": "Обновление 1.5.11 для macOS (Universal: Apple Silicon и Intel): ротация логов, отключение журнала подключений и резервная обновление через manifest.json."
   },
   "windows": {
     "versionCode": 23,
