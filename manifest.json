@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T13:03:58.738Z",
+  "updatedAt": "2026-12-08T13:32:29.711Z",
   "android": {
     "versionCode": 20109,
     "versionName": "2.1.9",
@@ -29,11 +29,11 @@
     "changelog": "Обновление 1.5.11 для macOS (Universal: Apple Silicon и Intel): ротация логов, отключение журнала подключений и резервное обновление через manifest.json."
   },
   "windows": {
-    "versionCode": 23,
-    "versionName": "1.5.11",
-    "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.11.exe?v=23",
-    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-windows/releases/download/windows-v1.5.11/SelykVPN-Setup-1.5.11.exe",
-    "sha256": "d06e5d7b1fea1f3a2de902012c98aee38e01707a071b38bacb9fb65bfa75f85e",
-    "changelog": "Обновление 1.5.11 для Windows 10/11 (x64): снижена нагрузка на диск от логов, принудительно отключён журнал подключений и добавлено резервное обновление через manifest.json."
+    "versionCode": 24,
+    "versionName": "1.5.12",
+    "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.12.exe?v=24",
+    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-windows/releases/download/windows-v1.5.12/SelykVPN-Setup-1.5.12.exe",
+    "sha256": "4943032c18482b47f7e01fba6b3bcddcb6857cd895c81710c753fc19116c212d",
+    "changelog": "Обновление 1.5.12 для Windows 10/11 (x64)."
   }
 }
