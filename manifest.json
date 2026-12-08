@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T13:32:29.711Z",
+  "updatedAt": "2026-12-08T13:42:29.841Z",
   "android": {
     "versionCode": 20109,
     "versionName": "2.1.9",
@@ -21,12 +21,12 @@
     "changelog": "Обновление 2.1.9 для Android: исправлена загрузка APK и баз geoip/geosite без обрыва на 60с, принудительно отключён журнал подключений и исправлена ротация vkturn.log."
   },
   "macos": {
-    "versionCode": 23,
-    "versionName": "1.5.11",
-    "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.11.pkg?v=23",
-    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/macos-v1.5.11/SelykVPN-Setup-1.5.11.pkg",
-    "sha256": "c24da4d86727801710d2b08f47f70ee839bb8e83c219cd2fea5a459df5b1b7de",
-    "changelog": "Обновление 1.5.11 для macOS (Universal: Apple Silicon и Intel): ротация логов, отключение журнала подключений и резервное обновление через manifest.json."
+    "versionCode": 24,
+    "versionName": "1.5.12",
+    "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.12.pkg?v=24",
+    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/macos-v1.5.12/SelykVPN-Setup-1.5.12.pkg",
+    "sha256": "1bae560c08b9c771e1ca4225886db898adbb35c7f37ead83062406c5609a5fc3",
+    "changelog": "Обновление 1.5.12 для macOS (Universal: Apple Silicon и Intel)."
   },
   "windows": {
     "versionCode": 24,
