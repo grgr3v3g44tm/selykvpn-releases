@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T17:03:30.480Z",
+  "updatedAt": "2026-12-10T17:03:49.075Z",
   "android": {
-    "versionCode": 20109,
-    "versionName": "2.1.9",
-    "url": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.9-universal.apk?v=20109",
-    "apkUrl": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.9-arm64-v8a.apk?v=20109",
-    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-android/releases/download/android-v2.1.9/selykvpn-2.1.9-universal.apk",
+    "versionCode": 20110,
+    "versionName": "2.1.10",
+    "url": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.10-universal.apk?v=20110",
+    "apkUrl": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.10-arm64-v8a.apk?v=20110",
+    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-android/releases/download/android-v2.1.10/selykvpn-2.1.10-universal.apk",
     "abiUrls": {
-      "arm64-v8a": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.9-arm64-v8a.apk?v=20109",
-      "armeabi-v7a": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.9-armeabi-v7a.apk?v=20109",
-      "x86_64": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.9-x86_64.apk?v=20109"
+      "arm64-v8a": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.10-arm64-v8a.apk?v=20110",
+      "armeabi-v7a": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.10-armeabi-v7a.apk?v=20110",
+      "x86_64": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.10-x86_64.apk?v=20110"
     },
-    "sha256": "0c09550582f67a0e4d90bc1f606197c0889ffc2e05b3ae9c63e15f0abcd308ef",
+    "sha256": "14c0467b748cef3033ab3458a4f9963f036f1ccf8696c8c95597ace02dff8f2e",
     "abiSha256": {
-      "arm64-v8a": "8202ec93cff4115664e5c1cc8d07622ed7abbc553f288f47cf13d1244e6aa3fa",
-      "armeabi-v7a": "d576637c4df12f4f160380eea26c39aa92b5ac405959e1ab747755e3ed90dfe2",
-      "x86_64": "69d0a328af7d9362fd03b9ce91ce24b59e15a0931795eb4e0d9f5e4d9d516ebb"
+      "arm64-v8a": "283b7b5032cbbf3f1cd2844b157f51b1e24b80bbd63b6f3c3fee4d08850ed3b0",
+      "armeabi-v7a": "f80c417f089b7fb0a1668ed79a54915b28b530965ef4b6b1dcb3f703b04f9724",
+      "x86_64": "ca1dd1cfba10335d0317ae15e39cf5cbc6f4cf88c598c1eec2fbaecc53c74fca"
     },
-    "changelog": "Обновление 2.1.9 для Android: исправлена загрузка APK и баз geoip/geosite без обрыва на 60с, принудительно отключён журнал подключений и исправлена ротация vkturn.log."
+    "changelog": "Обновление 2.1.10 для Android."
   },
   "macos": {
     "versionCode": 24,
