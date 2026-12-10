@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T17:03:49.075Z",
+  "updatedAt": "2026-12-10T17:04:13.328Z",
   "android": {
     "versionCode": 20110,
     "versionName": "2.1.10",
@@ -21,12 +21,12 @@
     "changelog": "Обновление 2.1.10 для Android."
   },
   "macos": {
-    "versionCode": 24,
-    "versionName": "1.5.12",
-    "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.12.pkg?v=24",
-    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/macos-v1.5.12/SelykVPN-Setup-1.5.12.pkg",
-    "sha256": "1bae560c08b9c771e1ca4225886db898adbb35c7f37ead83062406c5609a5fc3",
-    "changelog": "Обновление 1.5.12 для macOS (Universal: Apple Silicon и Intel)."
+    "versionCode": 25,
+    "versionName": "1.5.13",
+    "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.13.pkg?v=25",
+    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/macos-v1.5.13/SelykVPN-Setup-1.5.13.pkg",
+    "sha256": "a20c81b558946ac5a42923a1476e4d5606621adb9f8fc4c6bc7a15431e052740",
+    "changelog": "Обновление 1.5.13 для macOS (Universal: Apple Silicon и Intel)."
   },
   "windows": {
     "versionCode": 25,
