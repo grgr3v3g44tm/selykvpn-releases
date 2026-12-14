@@ -1,52 +1,63 @@
-# Selyk VPN (Селюк VPN) — Репозиторий официальных релизов
+# Селюк VPN — Официальные релизы
 
-[![Latest Release](https://img.shields.io/github/v/release/grgr3v3g44tm/selykvpn-releases?include_prereleases&label=Latest%20Release&color=blue)](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/latest)
-[![VirusTotal](https://img.shields.io/badge/VirusTotal-Clean-brightgreen)](https://www.virustotal.com/gui/file/539198bab87b2a66195e519a3ecf3c36a44a1aefcdd9a502223878a9c10a1127)
-[![Platform](https://img.shields.io/badge/Platforms-Android%20%7C%20Android%20TV%20%7C%20macOS%20%7C%20Windows-blue)](https://github.com/grgr3v3g44tm/selykvpn-releases)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/grgr3v3g44tm/selykvpn-android/blob/main/LICENSE)
+[![Platforms](https://img.shields.io/badge/Platforms-Android%20%7C%20Android%20TV%20%7C%20Windows%20%7C%20macOS-B91226)](https://github.com/grgr3v3g44tm/selykvpn-releases/releases)
 
-Официальное хранилище скомпилированных дистрибутивов и бинарных релизов сетевого комплекса **Селюк VPN (Selyk VPN)**:
-- **Селюк VPN Android & Android TV** (нативный клиент Jetpack Compose + Xray Core + VK TURN)
-- **Koala Clash Desktop** (настольный клиент для macOS и Windows на ядре Mihomo Meta)
+Официальный публичный репозиторий скомпилированных дистрибутивов, контрольных сумм SHA-256 и манифеста автообновлений [`manifest.json`](https://github.com/grgr3v3g44tm/selykvpn-releases/blob/main/manifest.json) для **Селюк VPN**:
+- **Android & Android TV** (Kotlin + Jetpack Compose + Xray Core + VK TURN)
+- **Windows x64** (Go + Wails + Svelte 5 + Xray Core + Wintun)
+- **macOS Universal 2** (Apple Silicon + Intel)
+
+> Основной Telegram-бот и Mini App: [@selykvpn_bot](https://t.me/selykvpn_bot) (`https://tgapp.selykvpn.xyz`)
 
 ---
 
-## 📱 Актуальный релиз: Селюк VPN Android v2.0.9
+## 📱 Android и Android TV — `v2.1.11` (сборка `20111`)
 
-> **Версия**: `2.0.9` (сборка `20009`)  
-> **Дата релиза**: Ноябрь 2026  
-> **Минимальные требования**: Android 8.0+ (API 26), включая планшеты, ТВ-приставки и умные телевизоры (Android TV / Google TV)
+- **Минимальные требования**: Android 7.0+ (API 24), смартфоны, планшеты, Android TV и Google TV
+- **Страница релиза**: [`android-v2.1.11`](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/tag/android-v2.1.11)
 
-### 📥 Прямые ссылки на скачивание APK
-
-| Архитектура | Файл | Размер | SHA-256 Контрольная сумма | Безопасность |
+| Архитектура | CDN (основная ссылка) | GitHub Releases (резерв) | SHA-256 | VirusTotal |
 |---|---|---|---|---|
-| **ARM64-v8a** *(Рекомендуется для 95% телефонов)* | [`selykvpn-2.0.9-arm64-v8a.apk`](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/android-v2.0.9/selykvpn-2.0.9-arm64-v8a.apk) | ~25.4 МБ | `539198bab87b2a66195e519a3ecf3c36a44a1aefcdd9a502223878a9c10a1127` | [VirusTotal Report](https://www.virustotal.com/gui/file/539198bab87b2a66195e519a3ecf3c36a44a1aefcdd9a502223878a9c10a1127) |
-| **Universal** *(Для любых устройств и ТВ)* | [`selykvpn-2.0.9-universal.apk`](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/android-v2.0.9/selykvpn-2.0.9-universal.apk) | ~62.0 МБ | `2d0004e607168b02c6077c525e8f2ca4fa3fcaf4b3dabb8cda1d74629e28b2a9` | [VirusTotal Report](https://www.virustotal.com/gui/file/2d0004e607168b02c6077c525e8f2ca4fa3fcaf4b3dabb8cda1d74629e28b2a9) |
-| **ARMeabi-v7a** *(Старые 32-битные устройства)* | [`selykvpn-2.0.9-armeabi-v7a.apk`](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/android-v2.0.9/selykvpn-2.0.9-armeabi-v7a.apk) | ~26.4 МБ | `cc88a539143885768eb26369eabe847bf99bb50e7dc265a91c42d30ea334fa23` | [VirusTotal Report](https://www.virustotal.com/gui/file/cc88a539143885768eb26369eabe847bf99bb50e7dc265a91c42d30ea334fa23) |
-| **x86_64** *(Эмуляторы, ChromeOS)* | [`selykvpn-2.0.9-x86_64.apk`](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/android-v2.0.9/selykvpn-2.0.9-x86_64.apk) | ~26.9 МБ | `0bf80270ce2ed0af6a4e3e3433a0693dfe956670f12b10f85f5d3d05f5c5c606` | [VirusTotal Report](https://www.virustotal.com/gui/file/0bf80270ce2ed0af6a4e3e3433a0693dfe956670f12b10f85f5d3d05f5c5c606) |
+| **ARM64-v8a** *(рекомендуется)* | [`selykvpn-2.1.11-arm64-v8a.apk`](https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.11-arm64-v8a.apk?v=20111) | [Скачать с GitHub](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/android-v2.1.11/selykvpn-2.1.11-arm64-v8a.apk) | `8985a7183d1df7d3a9f8f4f1df6fecc03d9c64c2d0f13ba06add5fc5dfdc3efc` | [Отчёт](https://www.virustotal.com/gui/file/8985a7183d1df7d3a9f8f4f1df6fecc03d9c64c2d0f13ba06add5fc5dfdc3efc) |
+| **Universal** *(все CPU / Android TV)* | [`selykvpn-2.1.11-universal.apk`](https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.11-universal.apk?v=20111) | [Скачать с GitHub](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/android-v2.1.11/selykvpn-2.1.11-universal.apk) | `da35610f970762a021c9e9581d78557f34a2d2893db535aa89b9afd127818e2f` | [Отчёт](https://www.virustotal.com/gui/file/da35610f970762a021c9e9581d78557f34a2d2893db535aa89b9afd127818e2f) |
+| **ARMeabi-v7a** *(32-bit ARM)* | [`selykvpn-2.1.11-armeabi-v7a.apk`](https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.11-armeabi-v7a.apk?v=20111) | [Скачать с GitHub](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/android-v2.1.11/selykvpn-2.1.11-armeabi-v7a.apk) | `13a5a1f08e0983b396be3ff1177e3e8b515eca95f2eb6bb5500afaa41b81f18f` | [Отчёт](https://www.virustotal.com/gui/file/13a5a1f08e0983b396be3ff1177e3e8b515eca95f2eb6bb5500afaa41b81f18f) |
+| **x86_64** *(эмуляторы / ChromeOS)* | [`selykvpn-2.1.11-x86_64.apk`](https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.11-x86_64.apk?v=20111) | [Скачать с GitHub](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/android-v2.1.11/selykvpn-2.1.11-x86_64.apk) | `35ffb145123676f938ece1f21708ecf4f03b70ab5bd186477e7d440e3e734964` | [Отчёт](https://www.virustotal.com/gui/file/35ffb145123676f938ece1f21708ecf4f03b70ab5bd186477e7d440e3e734964) |
+
+Файл контрольных сумм: [`SHA256SUMS.txt`](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/android-v2.1.11/SHA256SUMS.txt)
 
 ---
 
-### 🛡️ Проверка целостности файлов
+## 💻 Desktop: Windows и macOS — `v1.5.15` (сборка `27`)
 
-Скачайте файл [`SHA256SUMS.txt`](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/android-v2.0.9/SHA256SUMS.txt) и выполните в терминале:
+### Windows 10 / 11 (x64)
+- **Страница релиза**: [`windows-v1.5.15`](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/tag/windows-v1.5.15)
+- **Установщик (CDN)**: [`SelykVPN-Setup-1.5.15.exe`](https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.15.exe?v=27)
+- **Резерв (GitHub)**: [Скачать с GitHub](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/windows-v1.5.15/SelykVPN-Setup-1.5.15.exe)
+- **SHA-256**: `d3e7710b7aaf6cb23ea54a508b2ccb3233a542c78f339e15ebdd3426f341597b`
+- **Контрольные суммы**: [`SHA256SUMS.txt`](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/windows-v1.5.15/SHA256SUMS.txt) · [VirusTotal](https://www.virustotal.com/gui/file/d3e7710b7aaf6cb23ea54a508b2ccb3233a542c78f339e15ebdd3426f341597b)
 
+### macOS (Universal 2: Apple Silicon и Intel)
+- **Страница релиза**: [`macos-v1.5.15`](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/tag/macos-v1.5.15)
+- **Установщик (CDN)**: [`SelykVPN-Setup-1.5.15.pkg`](https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.15.pkg?v=27)
+- **Резерв (GitHub)**: [Скачать с GitHub](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/macos-v1.5.15/SelykVPN-Setup-1.5.15.pkg)
+- **SHA-256**: `93eb4dff2d0614f23b3ccd1f9a4db016c078a9f8f09e2ddb73df3fc5d014b654`
+- **Контрольные суммы**: [`SHA256SUMS-macos.txt`](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/macos-v1.5.15/SHA256SUMS-macos.txt)
+
+---
+
+## 🔄 Манифест автообновлений и проверка целостности
+
+Актуальные метаданные с контрольными суммами SHA-256 для клиентов публикуются в:
+- **CDN**: `https://cdn-1.selykvpn.xyz/apps/manifest.json`
+- **GitHub Raw**: `https://raw.githubusercontent.com/grgr3v3g44tm/selykvpn-releases/main/manifest.json`
+
+Проверка скачанного файла перед установкой:
 ```bash
+# Linux / macOS
 sha256sum -c SHA256SUMS.txt
-# или на macOS:
-shasum -a 256 -c SHA256SUMS.txt
+shasum -a 256 SelykVPN-Setup-1.5.15.pkg
 ```
-
----
-
-## 💻 Настольные клиенты: Koala Clash Desktop
-
-- **macOS**: [Koala Clash Desktop v1.5.3 (DMG / PKG)](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/tag/v1.5.3)
-- **Windows**: [Koala Clash Desktop v1.5.3 (Setup .exe)](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/tag/v1.5.3)
-
----
-
-## 📂 Исходный код
-
-- Android & Android TV Client: [grgr3v3g44tm/selykvpn-android](https://github.com/grgr3v3g44tm/selykvpn-android)
+```powershell
+# Windows PowerShell
+Get-FileHash .\SelykVPN-Setup-1.5.15.exe -Algorithm SHA256
+```
