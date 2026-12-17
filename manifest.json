@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T14:50:37.978Z",
+  "updatedAt": "2026-12-17T15:00:34.654Z",
   "android": {
     "versionCode": 20114,
     "versionName": "2.1.14",
@@ -21,12 +21,12 @@
     "changelog": "Обновление 2.1.14 для Android."
   },
   "macos": {
-    "versionCode": 33,
-    "versionName": "1.5.21",
-    "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.21.pkg?v=33",
-    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/macos-v1.5.21/SelykVPN-Setup-1.5.21.pkg",
-    "sha256": "91a60099620b297b29d8c3f6207876da7c287d08a57acabe10904dfb3a2b195c",
-    "changelog": "Исправление DNS на macOS (State:/Network/Global/DNS вместо перезаписи Wi-Fi/en0) и совместимость с Tailscale."
+    "versionCode": 34,
+    "versionName": "1.5.22",
+    "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.22.pkg?v=34",
+    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/macos-v1.5.22/SelykVPN-Setup-1.5.22.pkg",
+    "sha256": "17c0063b5e4a9657c5092bd5e8aa89c89f59c0402033d5aa6ce212a49c01b86a",
+    "changelog": "Исправление DNS на macOS (State:/Network/Global/DNS вместо перезаписи Wi-Fi/en0), сохранение SearchDomains, приоритет Setup DNS и совместимость с Tailscale."
   },
   "windows": {
     "versionCode": 32,
