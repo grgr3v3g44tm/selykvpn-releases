@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T18:48:34.452Z",
+  "updatedAt": "2026-12-20T19:11:10.483Z",
   "android": {
     "versionCode": 20114,
     "versionName": "2.1.14",
@@ -29,11 +29,11 @@
     "changelog": "Исправление DNS на macOS (State:/Network/Global/DNS вместо перезаписи Wi-Fi/en0), сохранение SearchDomains, приоритет Setup DNS и совместимость с Tailscale."
   },
   "windows": {
-    "versionCode": 35,
-    "versionName": "1.5.23",
-    "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.23.exe?v=35",
-    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/windows-v1.5.23/SelykVPN-Setup-1.5.23.exe",
-    "sha256": "be4b1f3be30e92952064e7768e06d7bb5cbf0b69abc39f423e9913b475a9f5fd",
-    "changelog": "Обновление 1.5.23 для Windows 10/11 (x64)."
+    "versionCode": 36,
+    "versionName": "1.5.24",
+    "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.24.exe?v=36",
+    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/windows-v1.5.24/SelykVPN-Setup-1.5.24.exe",
+    "sha256": "96e5776e0bcd0f858158df39ac33de17d034e616155f70a0272b775ec5d43057",
+    "changelog": "Обновление 1.5.24 для Windows 10/11 (x64)."
   }
 }
