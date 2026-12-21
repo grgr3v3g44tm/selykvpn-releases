@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T17:23:54.840Z",
+  "updatedAt": "2026-12-21T17:31:57.513Z",
   "android": {
     "versionCode": 20116,
     "versionName": "2.1.16",
@@ -29,11 +29,11 @@
     "changelog": "Обновление 1.5.29 для macOS (Universal: Apple Silicon и Intel)."
   },
   "windows": {
-    "versionCode": 40,
-    "versionName": "1.5.28",
-    "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.28.exe?v=40",
-    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/windows-v1.5.28/SelykVPN-Setup-1.5.28.exe",
-    "sha256": "9b6b0351e4f7738e97567650ccb0e6f10003ff75c696deba11e4a83c9474526e",
-    "changelog": "Обновление 1.5.28 для Windows 10/11 (x64)."
+    "versionCode": 41,
+    "versionName": "1.5.29",
+    "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.29.exe?v=41",
+    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/windows-v1.5.29/SelykVPN-Setup-1.5.29.exe",
+    "sha256": "e1b694f219d3b05b74c6ad49298589d3c74b1672e94d7bde62a7993d4796983a",
+    "changelog": "Обновление 1.5.29 для Windows 10/11 (x64)."
   }
 }
