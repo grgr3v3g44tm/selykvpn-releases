@@ -9,7 +9,7 @@
 
 > Основной Telegram-бот и Mini App: [@selykvpn_bot](https://t.me/selykvpn_bot) (`https://tgapp.selykvpn.xyz`)
 
-> Последнее обновление: `2026-12-21T17:31:57.513Z` *(файл генерируется автоматически при публикации релиза)*
+> Последнее обновление: `2026-12-22T21:48:30.088Z` *(файл генерируется автоматически при публикации релиза)*
 
 ---
 
@@ -29,7 +29,7 @@
 
 ---
 
-## 💻 Desktop: Windows и macOS — `v1.5.29` (сборка `41`)
+## 💻 Desktop: Windows и macOS
 
 ### Windows 10 / 11 (x64)
 - **Версия**: `v1.5.29` (сборка `41`)
@@ -40,12 +40,12 @@
 - **Контрольные суммы**: [`SHA256SUMS.txt`](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/windows-v1.5.29/SHA256SUMS.txt) · [VirusTotal](https://www.virustotal.com/gui/file/e1b694f219d3b05b74c6ad49298589d3c74b1672e94d7bde62a7993d4796983a)
 
 ### macOS (Universal 2: Apple Silicon и Intel)
-- **Версия**: `v1.5.29` (сборка `41`)
-- **Страница релиза**: [`macos-v1.5.29`](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/tag/macos-v1.5.29)
-- **Установщик (CDN)**: [`SelykVPN-Setup-1.5.29.pkg`](https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.29.pkg?v=41)
-- **Резерв (GitHub)**: [Скачать с GitHub](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/macos-v1.5.29/SelykVPN-Setup-1.5.29.pkg)
-- **SHA-256**: `8098624e3edd3904be98b764c4296571bf29f9674a1f79a14be6c5dd8c9e6dee`
-- **Контрольные суммы**: [`SHA256SUMS-macos.txt`](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/macos-v1.5.29/SHA256SUMS-macos.txt)
+- **Версия**: `v1.5.30` (сборка `42`)
+- **Страница релиза**: [`macos-v1.5.30`](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/tag/macos-v1.5.30)
+- **Установщик (CDN)**: [`SelykVPN-Setup-1.5.30.pkg`](https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.30.pkg?v=42)
+- **Резерв (GitHub)**: [Скачать с GitHub](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/macos-v1.5.30/SelykVPN-Setup-1.5.30.pkg)
+- **SHA-256**: `74ced6bb570458059fd2e02ddd4fdfc671bc93fb339c424921f405e3f41c06f0`
+- **Контрольные суммы**: [`SHA256SUMS-macos.txt`](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/macos-v1.5.30/SHA256SUMS-macos.txt)
 
 ---
 
@@ -59,7 +59,7 @@
 ```bash
 # Linux / macOS
 sha256sum -c SHA256SUMS.txt
-shasum -a 256 SelykVPN-Setup-1.5.29.pkg
+shasum -a 256 SelykVPN-Setup-1.5.30.pkg
 ```
 ```powershell
 # Windows PowerShell
