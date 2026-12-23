@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T11:49:25.173Z",
+  "updatedAt": "2026-12-23T11:52:31.633Z",
   "android": {
-    "versionCode": 20116,
-    "versionName": "2.1.16",
-    "url": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.16-universal.apk?v=20116",
-    "apkUrl": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.16-arm64-v8a.apk?v=20116",
-    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/android-v2.1.16/selykvpn-2.1.16-universal.apk",
+    "versionCode": 20117,
+    "versionName": "2.1.17",
+    "url": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.17-universal.apk?v=20117",
+    "apkUrl": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.17-arm64-v8a.apk?v=20117",
+    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/android-v2.1.17/selykvpn-2.1.17-universal.apk",
     "abiUrls": {
-      "arm64-v8a": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.16-arm64-v8a.apk?v=20116",
-      "armeabi-v7a": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.16-armeabi-v7a.apk?v=20116",
-      "x86_64": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.16-x86_64.apk?v=20116"
+      "arm64-v8a": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.17-arm64-v8a.apk?v=20117",
+      "armeabi-v7a": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.17-armeabi-v7a.apk?v=20117",
+      "x86_64": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.17-x86_64.apk?v=20117"
     },
-    "sha256": "3b0e587d55b0df8fa092743ca3e4926eb6491ef068011495dfc5b1cee63d05ef",
+    "sha256": "78662ae36447ad203ca42ca7e19cdf905c3e3730466cfcfabd15a9bc7ef904c1",
     "abiSha256": {
-      "arm64-v8a": "55fc4c900fd2399a5162ead619704dca6d16a14f85af3d12b91af5767433d8da",
-      "armeabi-v7a": "fae84ea07794fd34270851ca1a8c29866902ffce2ef8d2e439ceebe44ff0d2b1",
-      "x86_64": "7a10780a9406d3ff9992317ebc69530d52b006022de9738b2d2797f8760dcdad"
+      "arm64-v8a": "6f83804e3e154e5c3a189bb371d8c338c5eb34c4c375823a8f9b1ba4b9d70c0f",
+      "armeabi-v7a": "db1a4e4d93f863f80285855fe5257638ed67e453f5961ba192069293172acb73",
+      "x86_64": "a6fda29d6682c0005def735bff79e3b9b598448e543e7a7edd2fa01ab88e0231"
     },
-    "changelog": "Обновление 2.1.16 для Android."
+    "changelog": "Обновление 2.1.17 для Android."
   },
   "macos": {
     "versionCode": 43,
