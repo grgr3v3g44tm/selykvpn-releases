@@ -9,23 +9,23 @@
 
 > Основной Telegram-бот и Mini App: [@selykvpn_bot](https://t.me/selykvpn_bot) (`https://tgapp.selykvpn.xyz`)
 
-> Последнее обновление: `2026-12-23T11:49:25.173Z` *(файл генерируется автоматически при публикации релиза)*
+> Последнее обновление: `2026-12-23T11:52:31.633Z` *(файл генерируется автоматически при публикации релиза)*
 
 ---
 
-## 📱 Android и Android TV — `v2.1.16` (сборка `20116`)
+## 📱 Android и Android TV — `v2.1.17` (сборка `20117`)
 
 - **Минимальные требования**: Android 7.0+ (API 24), смартфоны, планшеты, Android TV и Google TV
-- **Страница релиза**: [`android-v2.1.16`](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/tag/android-v2.1.16)
+- **Страница релиза**: [`android-v2.1.17`](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/tag/android-v2.1.17)
 
 | Архитектура | CDN (основная ссылка) | GitHub Releases (резерв) | SHA-256 | VirusTotal |
 |---|---|---|---|---|
-| **ARM64-v8a** *(рекомендуется)* | [`selykvpn-2.1.16-arm64-v8a.apk`](https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.16-arm64-v8a.apk?v=20116) | [Скачать с GitHub](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/android-v2.1.16/selykvpn-2.1.16-arm64-v8a.apk) | `55fc4c900fd2399a5162ead619704dca6d16a14f85af3d12b91af5767433d8da` | [Отчёт](https://www.virustotal.com/gui/file/55fc4c900fd2399a5162ead619704dca6d16a14f85af3d12b91af5767433d8da) |
-| **Universal** *(все CPU / Android TV)* | [`selykvpn-2.1.16-universal.apk`](https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.16-universal.apk?v=20116) | [Скачать с GitHub](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/android-v2.1.16/selykvpn-2.1.16-universal.apk) | `3b0e587d55b0df8fa092743ca3e4926eb6491ef068011495dfc5b1cee63d05ef` | [Отчёт](https://www.virustotal.com/gui/file/3b0e587d55b0df8fa092743ca3e4926eb6491ef068011495dfc5b1cee63d05ef) |
-| **ARMeabi-v7a** *(32-bit ARM)* | [`selykvpn-2.1.16-armeabi-v7a.apk`](https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.16-armeabi-v7a.apk?v=20116) | [Скачать с GitHub](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/android-v2.1.16/selykvpn-2.1.16-armeabi-v7a.apk) | `fae84ea07794fd34270851ca1a8c29866902ffce2ef8d2e439ceebe44ff0d2b1` | [Отчёт](https://www.virustotal.com/gui/file/fae84ea07794fd34270851ca1a8c29866902ffce2ef8d2e439ceebe44ff0d2b1) |
-| **x86_64** *(эмуляторы / ChromeOS)* | [`selykvpn-2.1.16-x86_64.apk`](https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.16-x86_64.apk?v=20116) | [Скачать с GitHub](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/android-v2.1.16/selykvpn-2.1.16-x86_64.apk) | `7a10780a9406d3ff9992317ebc69530d52b006022de9738b2d2797f8760dcdad` | [Отчёт](https://www.virustotal.com/gui/file/7a10780a9406d3ff9992317ebc69530d52b006022de9738b2d2797f8760dcdad) |
+| **ARM64-v8a** *(рекомендуется)* | [`selykvpn-2.1.17-arm64-v8a.apk`](https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.17-arm64-v8a.apk?v=20117) | [Скачать с GitHub](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/android-v2.1.17/selykvpn-2.1.17-arm64-v8a.apk) | `6f83804e3e154e5c3a189bb371d8c338c5eb34c4c375823a8f9b1ba4b9d70c0f` | [Отчёт](https://www.virustotal.com/gui/file/6f83804e3e154e5c3a189bb371d8c338c5eb34c4c375823a8f9b1ba4b9d70c0f) |
+| **Universal** *(все CPU / Android TV)* | [`selykvpn-2.1.17-universal.apk`](https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.17-universal.apk?v=20117) | [Скачать с GitHub](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/android-v2.1.17/selykvpn-2.1.17-universal.apk) | `78662ae36447ad203ca42ca7e19cdf905c3e3730466cfcfabd15a9bc7ef904c1` | [Отчёт](https://www.virustotal.com/gui/file/78662ae36447ad203ca42ca7e19cdf905c3e3730466cfcfabd15a9bc7ef904c1) |
+| **ARMeabi-v7a** *(32-bit ARM)* | [`selykvpn-2.1.17-armeabi-v7a.apk`](https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.17-armeabi-v7a.apk?v=20117) | [Скачать с GitHub](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/android-v2.1.17/selykvpn-2.1.17-armeabi-v7a.apk) | `db1a4e4d93f863f80285855fe5257638ed67e453f5961ba192069293172acb73` | [Отчёт](https://www.virustotal.com/gui/file/db1a4e4d93f863f80285855fe5257638ed67e453f5961ba192069293172acb73) |
+| **x86_64** *(эмуляторы / ChromeOS)* | [`selykvpn-2.1.17-x86_64.apk`](https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.17-x86_64.apk?v=20117) | [Скачать с GitHub](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/android-v2.1.17/selykvpn-2.1.17-x86_64.apk) | `a6fda29d6682c0005def735bff79e3b9b598448e543e7a7edd2fa01ab88e0231` | [Отчёт](https://www.virustotal.com/gui/file/a6fda29d6682c0005def735bff79e3b9b598448e543e7a7edd2fa01ab88e0231) |
 
-Файл контрольных сумм: [`SHA256SUMS.txt`](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/android-v2.1.16/SHA256SUMS.txt)
+Файл контрольных сумм: [`SHA256SUMS.txt`](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/android-v2.1.17/SHA256SUMS.txt)
 
 ---
 
