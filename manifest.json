@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T16:24:11.166Z",
+  "updatedAt": "2026-12-23T16:55:01.937Z",
   "android": {
     "versionCode": 20117,
     "versionName": "2.1.17",
@@ -37,41 +37,41 @@
     "changelog": "Обновление 1.5.32 для Windows 10/11 (x64)."
   },
   "linux": {
-    "versionCode": 44,
-    "versionName": "1.5.32",
-    "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.32-amd64.deb?v=44",
-    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/linux-v1.5.32/SelykVPN-Setup-1.5.32-amd64.deb",
-    "sha256": "a98f67254f363f689e1e040d2b655f5adf2e1a604fe2ba97beb20d97acc59160",
-    "rpmUrl": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.32-x86_64.rpm?v=44",
-    "rpmFallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/linux-v1.5.32/SelykVPN-Setup-1.5.32-x86_64.rpm",
-    "rpmSha256": "9e1a78a143beea46ae1dff7b36e126f16efd29e4453618b2a9e19434e8c6a885",
-    "tarUrl": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Linux-1.5.32-amd64.tar.gz?v=44",
-    "tarFallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/linux-v1.5.32/SelykVPN-Linux-1.5.32-amd64.tar.gz",
-    "tarSha256": "b5355815c50854f21e0bd2adf71f39bb1d9842703fe6a3021ba10a81950804fa",
+    "versionCode": 45,
+    "versionName": "1.5.33",
+    "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.33-amd64.deb?v=45",
+    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/linux-v1.5.33/SelykVPN-Setup-1.5.33-amd64.deb",
+    "sha256": "839ce40e1cf25c300aab3c6b472afab59b2d9dbdf92e7c744c35c88f3fa6e3be",
+    "rpmUrl": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.33-x86_64.rpm?v=45",
+    "rpmFallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/linux-v1.5.33/SelykVPN-Setup-1.5.33-x86_64.rpm",
+    "rpmSha256": "2baebb20fca41b20d039e677d4f129a6f5b3e143279e918a472e7e8759fd53e2",
+    "tarUrl": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Linux-1.5.33-amd64.tar.gz?v=45",
+    "tarFallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/linux-v1.5.33/SelykVPN-Linux-1.5.33-amd64.tar.gz",
+    "tarSha256": "145bf24cc326f6804a477dc0e47a212e84755ca1b6f6a3eed69a4fc22006b8d7",
     "archUrls": {
       "amd64": {
-        "deb": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.32-amd64.deb?v=44",
-        "rpm": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.32-x86_64.rpm?v=44",
-        "tar": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Linux-1.5.32-amd64.tar.gz?v=44"
+        "deb": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.33-amd64.deb?v=45",
+        "rpm": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.33-x86_64.rpm?v=45",
+        "tar": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Linux-1.5.33-amd64.tar.gz?v=45"
       },
       "arm64": {
-        "deb": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.32-arm64.deb?v=44",
-        "rpm": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.32-aarch64.rpm?v=44",
-        "tar": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Linux-1.5.32-arm64.tar.gz?v=44"
+        "deb": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.33-arm64.deb?v=45",
+        "rpm": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.33-aarch64.rpm?v=45",
+        "tar": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Linux-1.5.33-arm64.tar.gz?v=45"
       }
     },
     "archSha256": {
       "amd64": {
-        "deb": "a98f67254f363f689e1e040d2b655f5adf2e1a604fe2ba97beb20d97acc59160",
-        "rpm": "9e1a78a143beea46ae1dff7b36e126f16efd29e4453618b2a9e19434e8c6a885",
-        "tar": "b5355815c50854f21e0bd2adf71f39bb1d9842703fe6a3021ba10a81950804fa"
+        "deb": "839ce40e1cf25c300aab3c6b472afab59b2d9dbdf92e7c744c35c88f3fa6e3be",
+        "rpm": "2baebb20fca41b20d039e677d4f129a6f5b3e143279e918a472e7e8759fd53e2",
+        "tar": "145bf24cc326f6804a477dc0e47a212e84755ca1b6f6a3eed69a4fc22006b8d7"
       },
       "arm64": {
-        "deb": "8440204da6067e5acf5592ceb3f55fd1c1c2f37ad3caacf5b90005e6dfe2f427",
-        "rpm": "df2493ad4ffbad29573c2f8e697c73666afb3eff0f46aeb7d2ee03881ddf7f0f",
-        "tar": "58035641025cd989dc113e11a55b22114eb7838d97a8f2e58a1b3892a3d07f48"
+        "deb": "dc48ec2d73fec121d7f937f7c242ed1b064d97f5446ecfd3c03b257a47284f43",
+        "rpm": "ea0b3a698232ae34a24dd11e9a910d59aacbf3f98a1e24d93105403394e7da3f",
+        "tar": "f607360ef4370f04e23f363ea7dd360f78e147ad91e5d712288a308fe8309518"
       }
     },
-    "changelog": "Первый релиз Селюк VPN 1.5.32 для Linux (amd64/arm64: .deb, .rpm, .tar.gz)."
+    "changelog": "Исправлен запуск VPN на Linux (geoip.dat/geosite.dat), иконки приложения (16..512 + pixmaps + GTK prgname) и диагностика QR-входа."
   }
 }
