@@ -10,7 +10,7 @@
 
 > Основной Telegram-бот и Mini App: [@selykvpn_bot](https://t.me/selykvpn_bot) (`https://tgapp.selykvpn.xyz`)
 
-> Последнее обновление: `2026-12-23T18:00:24.639Z` *(файл генерируется автоматически при публикации релиза)*
+> Последнее обновление: `2026-12-25T16:52:33.342Z` *(файл генерируется автоматически при публикации релиза)*
 
 ---
 
@@ -41,12 +41,12 @@
 - **Контрольные суммы**: [`SHA256SUMS.txt`](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/windows-v1.5.32/SHA256SUMS.txt) · [VirusTotal](https://www.virustotal.com/gui/file/0e16301f85fee1d490005616279ab6d19c972f8e8688b01788533ca17942f769)
 
 ### macOS (Universal 2: Apple Silicon и Intel)
-- **Версия**: `v1.5.32` (сборка `44`)
-- **Страница релиза**: [`macos-v1.5.32`](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/tag/macos-v1.5.32)
-- **Установщик (CDN)**: [`SelykVPN-Setup-1.5.32.pkg`](https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.32.pkg?v=44)
-- **Резерв (GitHub)**: [Скачать с GitHub](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/macos-v1.5.32/SelykVPN-Setup-1.5.32.pkg)
-- **SHA-256**: `a2fa33a4885bfdf01fbfbfa81f409b7e59d96fac3c0c30264c86cb53f14bbe2c`
-- **Контрольные суммы**: [`SHA256SUMS-macos.txt`](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/macos-v1.5.32/SHA256SUMS-macos.txt)
+- **Версия**: `v1.5.36` (сборка `48`)
+- **Страница релиза**: [`macos-v1.5.36`](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/tag/macos-v1.5.36)
+- **Установщик (CDN)**: [`SelykVPN-Setup-1.5.36.pkg`](https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.36.pkg?v=48)
+- **Резерв (GitHub)**: [Скачать с GitHub](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/macos-v1.5.36/SelykVPN-Setup-1.5.36.pkg)
+- **SHA-256**: `c994f296e8f969b662ce9e3c885637a86706e997cf966d20fe438f0b1cbb4700`
+- **Контрольные суммы**: [`SHA256SUMS-macos.txt`](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/macos-v1.5.36/SHA256SUMS-macos.txt)
 
 ### Linux (amd64 и arm64)
 - **Версия**: `v1.5.35` (сборка `47`)
@@ -75,7 +75,7 @@
 ```bash
 # Linux / macOS
 sha256sum -c SHA256SUMS.txt
-shasum -a 256 SelykVPN-Setup-1.5.32.pkg
+shasum -a 256 SelykVPN-Setup-1.5.36.pkg
 ```
 ```powershell
 # Windows PowerShell
