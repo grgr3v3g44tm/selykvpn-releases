@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T13:39:15.192Z",
+  "updatedAt": "2026-12-27T13:42:43.129Z",
   "android": {
-    "versionCode": 20118,
-    "versionName": "2.1.18",
-    "url": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.18-universal.apk?v=20118",
-    "apkUrl": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.18-arm64-v8a.apk?v=20118",
-    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/android-v2.1.18/selykvpn-2.1.18-universal.apk",
+    "versionCode": 20119,
+    "versionName": "2.1.19",
+    "url": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.19-universal.apk?v=20119",
+    "apkUrl": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.19-arm64-v8a.apk?v=20119",
+    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/android-v2.1.19/selykvpn-2.1.19-universal.apk",
     "abiUrls": {
-      "arm64-v8a": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.18-arm64-v8a.apk?v=20118",
-      "armeabi-v7a": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.18-armeabi-v7a.apk?v=20118",
-      "x86_64": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.18-x86_64.apk?v=20118"
+      "arm64-v8a": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.19-arm64-v8a.apk?v=20119",
+      "armeabi-v7a": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.19-armeabi-v7a.apk?v=20119",
+      "x86_64": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.19-x86_64.apk?v=20119"
     },
-    "sha256": "fb350c459e9aba1d1245a5bd0c07966696a1c04d357d3c637248a97f29b4da08",
+    "sha256": "93aa260e8f03fa2144f967badc04092feebfe8bc7e07f6e03b84a9b6d5808aed",
     "abiSha256": {
-      "arm64-v8a": "b1b61b5ac7be8bfcd12f9378af0dca92b894b73ec758fea8469087dac86ceef8",
-      "armeabi-v7a": "eda5af1d9336ee86412027b0dca2ccb36a12f1da3db689321a074e18a5f28524",
-      "x86_64": "7a4cd62d3da2c97a3c5fccec58002a6fbd3a3cd3856f199aaf84217cebad68b0"
+      "arm64-v8a": "f1b4f885b852e7b40d6f22540ab133cf3b2afe6a53306d8266b665e1db4fbd5e",
+      "armeabi-v7a": "3972c3db7364df5c4eac8dfad29bb34585d4b62cec0fe04dc4ffbc1094c7b5d2",
+      "x86_64": "5a2520879e967b8a8503847dda94ff812cbea3b9e0978a5c751593a9ec4bf70c"
     },
-    "changelog": "Обновление 2.1.18 для Android."
+    "changelog": "Обновлены ядра core-go и libxray, Ed25519-проверка обновлений, улучшена защита и стабильность"
   },
   "macos": {
     "versionCode": 49,
@@ -75,5 +75,5 @@
     "changelog": "Обновление 1.5.35 для Linux (amd64 / arm64: .deb, .rpm, .tar.gz)."
   },
   "signatureAlg": "ed25519",
-  "signature": "PfKa0vDW0eSa2U0QLUs8wTYmR4gp70NkEAPXBvKYAg70DOfqDcpqcUg1NNm+xfFkR1MzmTKoYvCuNIxzGH8uBw=="
+  "signature": "tTtOPcwQZ4axhNLqGgCmZKDuv172iGAsKOYFZeOcefFXWwBVBXlRWKXFhwgIktrsEwTavbp1ZvhJmJPA22emAA=="
 }
