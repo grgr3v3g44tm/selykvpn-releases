@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T14:21:14.658Z",
+  "updatedAt": "2026-12-27T16:42:29.300Z",
   "android": {
     "versionCode": 20120,
     "versionName": "2.1.20",
@@ -21,12 +21,12 @@
     "changelog": "Новое ядро libxray (routeRace + firstroute), subscriptionToken, PingSlots, пинг секции, обновление на Home, выбор сервера на адрес + QUICSink, Kill Switch (ОС) и backoff"
   },
   "macos": {
-    "versionCode": 50,
-    "versionName": "1.5.38",
-    "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.38.pkg?v=50",
-    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/macos-v1.5.38/SelykVPN-Setup-1.5.38.pkg",
-    "sha256": "8ada293e95def8fcf18dfd55218edd0c5406a953a61d2e86f4f091233d06e536",
-    "changelog": "Быстрый пинг (pingSlots + routeRace), fast-start auto-select, Kill Switch (pf с Tailscale), выбор сервера на адрес + QUICSink, обновление на Home, пинг секции, subscriptionToken"
+    "versionCode": 51,
+    "versionName": "1.5.39",
+    "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.39.pkg?v=51",
+    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/macos-v1.5.39/SelykVPN-Setup-1.5.39.pkg",
+    "sha256": "227abc99aa745b7151d3151ef7629e9eb41b5cf8850cded6ce8815693d1c277c",
+    "changelog": "Обновлена формулировка лимита устройств (убрано слово «слоты»)."
   },
   "windows": {
     "versionCode": 50,
@@ -73,7 +73,5 @@
       }
     },
     "changelog": "Быстрый пинг (pingSlots + routeRace), fast-start auto-select, Kill Switch (nftables с Tailscale), выбор сервера на адрес + QUICSink, обновление на Home, пинг секции, subscriptionToken"
-  },
-  "signatureAlg": "ed25519",
-  "signature": "IRu3ZbskpqmTsug8mxaG4oV506TrdDMsNykszme5m69K5evRM/KRpKQNxaQIsL2ktof9S7pHJhF8SOx4scXMAA=="
+  }
 }
