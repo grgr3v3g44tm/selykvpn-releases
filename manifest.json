@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T14:18:52.997Z",
+  "updatedAt": "2026-12-27T14:20:04.320Z",
   "android": {
     "versionCode": 20119,
     "versionName": "2.1.19",
@@ -37,43 +37,43 @@
     "changelog": "Быстрый пинг (pingSlots + routeRace), fast-start auto-select, Kill Switch (WFP с Tailscale), выбор сервера на адрес + QUICSink, обновление на Home, пинг секции, subscriptionToken"
   },
   "linux": {
-    "versionCode": 49,
-    "versionName": "1.5.37",
-    "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.37-amd64.deb?v=49",
-    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/linux-v1.5.37/SelykVPN-Setup-1.5.37-amd64.deb",
-    "sha256": "3bbec19d4cfd03a6d7ea089ec7cbef65a4c2a4a8de2f8d0db8ea990549a68888",
-    "rpmUrl": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.37-x86_64.rpm?v=49",
-    "rpmFallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/linux-v1.5.37/SelykVPN-Setup-1.5.37-x86_64.rpm",
-    "rpmSha256": "69ef6bea457a90a2a71a49ff9eaeca5bba660e575d789eecf4653a8cbbe9be75",
-    "tarUrl": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Linux-1.5.37-amd64.tar.gz?v=49",
-    "tarFallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/linux-v1.5.37/SelykVPN-Linux-1.5.37-amd64.tar.gz",
-    "tarSha256": "897364d2aae6aaff7c717a08c1d7d6a968ff0a91bad8527f088636b5e204eed1",
+    "versionCode": 50,
+    "versionName": "1.5.38",
+    "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.38-amd64.deb?v=50",
+    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/linux-v1.5.38/SelykVPN-Setup-1.5.38-amd64.deb",
+    "sha256": "f0b2f081be3aa8c1328cad97e107d21d4797d5e882e4d9a77d7142dcd214fd05",
+    "rpmUrl": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.38-x86_64.rpm?v=50",
+    "rpmFallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/linux-v1.5.38/SelykVPN-Setup-1.5.38-x86_64.rpm",
+    "rpmSha256": "2a2c56ea689bf03c5b77ebc5261d107e85805b2fa83b050e753ab57719e68e64",
+    "tarUrl": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Linux-1.5.38-amd64.tar.gz?v=50",
+    "tarFallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/linux-v1.5.38/SelykVPN-Linux-1.5.38-amd64.tar.gz",
+    "tarSha256": "aecedddd93a2e45d24cc50d446a24dfe63fa2cf97144ba886c20e893c832d9a7",
     "archUrls": {
       "amd64": {
-        "deb": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.37-amd64.deb?v=49",
-        "rpm": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.37-x86_64.rpm?v=49",
-        "tar": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Linux-1.5.37-amd64.tar.gz?v=49"
+        "deb": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.38-amd64.deb?v=50",
+        "rpm": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.38-x86_64.rpm?v=50",
+        "tar": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Linux-1.5.38-amd64.tar.gz?v=50"
       },
       "arm64": {
-        "deb": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.37-arm64.deb?v=49",
-        "rpm": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.37-aarch64.rpm?v=49",
-        "tar": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Linux-1.5.37-arm64.tar.gz?v=49"
+        "deb": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.38-arm64.deb?v=50",
+        "rpm": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.38-aarch64.rpm?v=50",
+        "tar": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Linux-1.5.38-arm64.tar.gz?v=50"
       }
     },
     "archSha256": {
       "amd64": {
-        "deb": "3bbec19d4cfd03a6d7ea089ec7cbef65a4c2a4a8de2f8d0db8ea990549a68888",
-        "rpm": "69ef6bea457a90a2a71a49ff9eaeca5bba660e575d789eecf4653a8cbbe9be75",
-        "tar": "897364d2aae6aaff7c717a08c1d7d6a968ff0a91bad8527f088636b5e204eed1"
+        "deb": "f0b2f081be3aa8c1328cad97e107d21d4797d5e882e4d9a77d7142dcd214fd05",
+        "rpm": "2a2c56ea689bf03c5b77ebc5261d107e85805b2fa83b050e753ab57719e68e64",
+        "tar": "aecedddd93a2e45d24cc50d446a24dfe63fa2cf97144ba886c20e893c832d9a7"
       },
       "arm64": {
-        "deb": "6ff5f1d61fee47b1bb62a067af95b02e50e40e4f75d25a17dd14814797009af4",
-        "rpm": "1067ba3b78390c763913fe2e8645d64e2037d177321c4891312a3bf7ebb47053",
-        "tar": "8ee6f83b64815eb2c21ece0c5688e63cb15fd0382a423fa6a72eb2caf31a0bff"
+        "deb": "81eea107cc8b5efaac1cfbd0b357e2b342d27e1b3a27866a8a095ca228fb2f2e",
+        "rpm": "1130c5ed443c667d03c2f74f18872e5ea7a155069028df496d1d9704c2444b80",
+        "tar": "4fd120e27ed27f1ebf3b7afc32ed62e8736a77c23c533b17214f9bbab126e22d"
       }
     },
-    "changelog": "Безопасность и стабильность: Ed25519-подписанный манифест, оптимизации VLESS/XHTTP и DoH без ECS"
+    "changelog": "Быстрый пинг (pingSlots + routeRace), fast-start auto-select, Kill Switch (nftables с Tailscale), выбор сервера на адрес + QUICSink, обновление на Home, пинг секции, subscriptionToken"
   },
   "signatureAlg": "ed25519",
-  "signature": "km742AJOyvkK6Dry1hrD8TlokY1Y7Qt+pw7hhCPCaA2lubtSpFaTV5BItrmlw9wt3K4nGZJlzmmJc6crXzQkAg=="
+  "signature": "o6WADn/p/DibkSE1Leavva+SLX14JmPRrpnXOMXExtzQCD58vGQV9Nbf0oxxFeM38LvEHdH/to9jZZ5NWiYhCQ=="
 }
