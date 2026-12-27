@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T13:38:42.287Z",
+  "updatedAt": "2026-12-27T13:39:15.192Z",
   "android": {
     "versionCode": 20118,
     "versionName": "2.1.18",
@@ -29,12 +29,12 @@
     "changelog": "Безопасность и стабильность: защита IPv6 (pf_darwin), Ed25519-проверка обновлений, исправления VLESS/XHTTP и DoH без ECS"
   },
   "windows": {
-    "versionCode": 48,
-    "versionName": "1.5.36",
-    "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.36.exe?v=48",
-    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/windows-v1.5.36/SelykVPN-Setup-1.5.36.exe",
-    "sha256": "e087c53054cf6247ef377fb0f0340649cb3f671fcf14e3deb180f5163bf4f526",
-    "changelog": "Обновление 1.5.36 для Windows 10/11 (x64)."
+    "versionCode": 49,
+    "versionName": "1.5.37",
+    "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.37.exe?v=49",
+    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/windows-v1.5.37/SelykVPN-Setup-1.5.37.exe",
+    "sha256": "c75fabcecc000a54b4d7aa3cbbe9216a8b2de25ea6780d9e8424d61ee02dbd92",
+    "changelog": "Безопасность и стабильность: Ed25519-подписанный манифест, исправления VLESS/XHTTP и DoH без ECS"
   },
   "linux": {
     "versionCode": 47,
@@ -73,5 +73,7 @@
       }
     },
     "changelog": "Обновление 1.5.35 для Linux (amd64 / arm64: .deb, .rpm, .tar.gz)."
-  }
+  },
+  "signatureAlg": "ed25519",
+  "signature": "PfKa0vDW0eSa2U0QLUs8wTYmR4gp70NkEAPXBvKYAg70DOfqDcpqcUg1NNm+xfFkR1MzmTKoYvCuNIxzGH8uBw=="
 }
