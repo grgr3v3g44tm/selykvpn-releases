@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T14:18:46.861Z",
+  "updatedAt": "2026-12-27T14:18:52.997Z",
   "android": {
     "versionCode": 20119,
     "versionName": "2.1.19",
@@ -29,12 +29,12 @@
     "changelog": "Быстрый пинг (pingSlots + routeRace), fast-start auto-select, Kill Switch (pf с Tailscale), выбор сервера на адрес + QUICSink, обновление на Home, пинг секции, subscriptionToken"
   },
   "windows": {
-    "versionCode": 49,
-    "versionName": "1.5.37",
-    "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.37.exe?v=49",
-    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/windows-v1.5.37/SelykVPN-Setup-1.5.37.exe",
-    "sha256": "c75fabcecc000a54b4d7aa3cbbe9216a8b2de25ea6780d9e8424d61ee02dbd92",
-    "changelog": "Безопасность и стабильность: Ed25519-подписанный манифест, исправления VLESS/XHTTP и DoH без ECS"
+    "versionCode": 50,
+    "versionName": "1.5.38",
+    "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.38.exe?v=50",
+    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/windows-v1.5.38/SelykVPN-Setup-1.5.38.exe",
+    "sha256": "cabf9e3ea46dd11ba157b5830b1bb9adb20884d9d5a65c7940d52710a59a2cdb",
+    "changelog": "Быстрый пинг (pingSlots + routeRace), fast-start auto-select, Kill Switch (WFP с Tailscale), выбор сервера на адрес + QUICSink, обновление на Home, пинг секции, subscriptionToken"
   },
   "linux": {
     "versionCode": 49,
@@ -75,5 +75,5 @@
     "changelog": "Безопасность и стабильность: Ed25519-подписанный манифест, оптимизации VLESS/XHTTP и DoH без ECS"
   },
   "signatureAlg": "ed25519",
-  "signature": "BNotycjoJieuuAOh+zdPvzWijDdYlLEuS698abrxRNKuLmOrXP7KBfspj42asN4AEEyFllvLjsg+kZf1MYAUCg=="
+  "signature": "km742AJOyvkK6Dry1hrD8TlokY1Y7Qt+pw7hhCPCaA2lubtSpFaTV5BItrmlw9wt3K4nGZJlzmmJc6crXzQkAg=="
 }
