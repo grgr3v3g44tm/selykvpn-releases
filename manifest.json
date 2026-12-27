@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T13:54:59.531Z",
+  "updatedAt": "2026-12-27T14:18:46.861Z",
   "android": {
     "versionCode": 20119,
     "versionName": "2.1.19",
@@ -21,12 +21,12 @@
     "changelog": "Обновлены ядра core-go и libxray, Ed25519-проверка обновлений, улучшена защита и стабильность"
   },
   "macos": {
-    "versionCode": 49,
-    "versionName": "1.5.37",
-    "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.37.pkg?v=49",
-    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/macos-v1.5.37/SelykVPN-Setup-1.5.37.pkg",
-    "sha256": "cd7f0a7ddaa84affc3b62afcab41a4ec3d965dc44f230e367f057fdf5bb3a9fe",
-    "changelog": "Безопасность и стабильность: защита IPv6 (pf_darwin), Ed25519-проверка обновлений, исправления VLESS/XHTTP и DoH без ECS"
+    "versionCode": 50,
+    "versionName": "1.5.38",
+    "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.38.pkg?v=50",
+    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/macos-v1.5.38/SelykVPN-Setup-1.5.38.pkg",
+    "sha256": "8ada293e95def8fcf18dfd55218edd0c5406a953a61d2e86f4f091233d06e536",
+    "changelog": "Быстрый пинг (pingSlots + routeRace), fast-start auto-select, Kill Switch (pf с Tailscale), выбор сервера на адрес + QUICSink, обновление на Home, пинг секции, subscriptionToken"
   },
   "windows": {
     "versionCode": 49,
@@ -75,5 +75,5 @@
     "changelog": "Безопасность и стабильность: Ed25519-подписанный манифест, оптимизации VLESS/XHTTP и DoH без ECS"
   },
   "signatureAlg": "ed25519",
-  "signature": "vN+deFVDmdhKMYlfAofo8Ur+1gUA/PLLLSj0jgWHRmWNs80QCGtmobR2YVgNSvRo/sdlNjTrwsonffPvsmATDA=="
+  "signature": "BNotycjoJieuuAOh+zdPvzWijDdYlLEuS698abrxRNKuLmOrXP7KBfspj42asN4AEEyFllvLjsg+kZf1MYAUCg=="
 }
