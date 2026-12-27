@@ -10,7 +10,7 @@
 
 > Основной Telegram-бот и Mini App: [@selykvpn_bot](https://t.me/selykvpn_bot) (`https://tgapp.selykvpn.xyz`)
 
-> Последнее обновление: `2026-12-27T16:42:32.495Z` *(файл генерируется автоматически при публикации релиза)*
+> Последнее обновление: `2026-12-27T16:42:36.044Z` *(файл генерируется автоматически при публикации релиза)*
 
 ---
 
@@ -30,7 +30,7 @@
 
 ---
 
-## 💻 Desktop: Windows, macOS и Linux
+## 💻 Desktop: Windows, macOS и Linux — `v1.5.39` (сборка `51`)
 
 ### Windows 10 / 11 (x64)
 - **Версия**: `v1.5.39` (сборка `51`)
@@ -49,19 +49,19 @@
 - **Контрольные суммы**: [`SHA256SUMS-macos.txt`](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/macos-v1.5.39/SHA256SUMS-macos.txt)
 
 ### Linux (amd64 и arm64)
-- **Версия**: `v1.5.38` (сборка `50`)
-- **Страница релиза**: [`linux-v1.5.38`](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/tag/linux-v1.5.38)
+- **Версия**: `v1.5.39` (сборка `51`)
+- **Страница релиза**: [`linux-v1.5.39`](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/tag/linux-v1.5.39)
 
 | Пакет | CDN (основная ссылка) | GitHub Releases (резерв) | SHA-256 |
 |---|---|---|---|
-| **amd64** — Debian / Ubuntu (.deb) | [`SelykVPN-Setup-1.5.38-amd64.deb`](https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.38-amd64.deb?v=50) | [Скачать с GitHub](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/linux-v1.5.38/SelykVPN-Setup-1.5.38-amd64.deb) | `f0b2f081be3aa8c1328cad97e107d21d4797d5e882e4d9a77d7142dcd214fd05` |
-| **amd64** — Fedora / RHEL (.rpm) | [`SelykVPN-Setup-1.5.38-x86_64.rpm`](https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.38-x86_64.rpm?v=50) | [Скачать с GitHub](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/linux-v1.5.38/SelykVPN-Setup-1.5.38-x86_64.rpm) | `2a2c56ea689bf03c5b77ebc5261d107e85805b2fa83b050e753ab57719e68e64` |
-| **amd64** — Портативный архив (.tar.gz) | [`SelykVPN-Linux-1.5.38-amd64.tar.gz`](https://cdn-1.selykvpn.xyz/apps/SelykVPN-Linux-1.5.38-amd64.tar.gz?v=50) | [Скачать с GitHub](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/linux-v1.5.38/SelykVPN-Linux-1.5.38-amd64.tar.gz) | `aecedddd93a2e45d24cc50d446a24dfe63fa2cf97144ba886c20e893c832d9a7` |
-| **arm64** — Debian / Ubuntu (.deb) | [`SelykVPN-Setup-1.5.38-arm64.deb`](https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.38-arm64.deb?v=50) | [Скачать с GitHub](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/linux-v1.5.38/SelykVPN-Setup-1.5.38-arm64.deb) | `81eea107cc8b5efaac1cfbd0b357e2b342d27e1b3a27866a8a095ca228fb2f2e` |
-| **arm64** — Fedora / RHEL (.rpm) | [`SelykVPN-Setup-1.5.38-aarch64.rpm`](https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.38-aarch64.rpm?v=50) | [Скачать с GitHub](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/linux-v1.5.38/SelykVPN-Setup-1.5.38-aarch64.rpm) | `1130c5ed443c667d03c2f74f18872e5ea7a155069028df496d1d9704c2444b80` |
-| **arm64** — Портативный архив (.tar.gz) | [`SelykVPN-Linux-1.5.38-arm64.tar.gz`](https://cdn-1.selykvpn.xyz/apps/SelykVPN-Linux-1.5.38-arm64.tar.gz?v=50) | [Скачать с GitHub](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/linux-v1.5.38/SelykVPN-Linux-1.5.38-arm64.tar.gz) | `4fd120e27ed27f1ebf3b7afc32ed62e8736a77c23c533b17214f9bbab126e22d` |
+| **amd64** — Debian / Ubuntu (.deb) | [`SelykVPN-Setup-1.5.39-amd64.deb`](https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.39-amd64.deb?v=51) | [Скачать с GitHub](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/linux-v1.5.39/SelykVPN-Setup-1.5.39-amd64.deb) | `514370724417694f43c0a2452cf8c6b10343472804edfc6f2f63bbffd3405f79` |
+| **amd64** — Fedora / RHEL (.rpm) | [`SelykVPN-Setup-1.5.39-x86_64.rpm`](https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.39-x86_64.rpm?v=51) | [Скачать с GitHub](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/linux-v1.5.39/SelykVPN-Setup-1.5.39-x86_64.rpm) | `31d06b84afeac51eeecd25d12207897fb054b55f9102cadf222a5f120e91fa55` |
+| **amd64** — Портативный архив (.tar.gz) | [`SelykVPN-Linux-1.5.39-amd64.tar.gz`](https://cdn-1.selykvpn.xyz/apps/SelykVPN-Linux-1.5.39-amd64.tar.gz?v=51) | [Скачать с GitHub](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/linux-v1.5.39/SelykVPN-Linux-1.5.39-amd64.tar.gz) | `fc3c4a33a0e75ae37e786c3b52d718124df067711b087e1dc753603bed842bba` |
+| **arm64** — Debian / Ubuntu (.deb) | [`SelykVPN-Setup-1.5.39-arm64.deb`](https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.39-arm64.deb?v=51) | [Скачать с GitHub](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/linux-v1.5.39/SelykVPN-Setup-1.5.39-arm64.deb) | `c147a94202619efab90eaada2182415587a4f3b280a5ec3cbc1fa56d4a5cc980` |
+| **arm64** — Fedora / RHEL (.rpm) | [`SelykVPN-Setup-1.5.39-aarch64.rpm`](https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.39-aarch64.rpm?v=51) | [Скачать с GitHub](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/linux-v1.5.39/SelykVPN-Setup-1.5.39-aarch64.rpm) | `e1ddb001d96fb27a4fd8b56f2e5fd566c7f6ce0b68b29bf2fe4e7525f748e7cf` |
+| **arm64** — Портативный архив (.tar.gz) | [`SelykVPN-Linux-1.5.39-arm64.tar.gz`](https://cdn-1.selykvpn.xyz/apps/SelykVPN-Linux-1.5.39-arm64.tar.gz?v=51) | [Скачать с GitHub](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/linux-v1.5.39/SelykVPN-Linux-1.5.39-arm64.tar.gz) | `cd4f24a9437b4e1855fcf174c0e80ae48cfff1ffd688bb13e33463d1a0463293` |
 
-Файл контрольных сумм: [`SHA256SUMS-linux.txt`](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/linux-v1.5.38/SHA256SUMS-linux.txt)
+Файл контрольных сумм: [`SHA256SUMS-linux.txt`](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/linux-v1.5.39/SHA256SUMS-linux.txt)
 
 ---
 
