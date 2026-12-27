@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T16:42:39.318Z",
+  "updatedAt": "2026-12-27T16:42:49.535Z",
   "android": {
     "versionCode": 20121,
     "versionName": "2.1.21",
@@ -73,5 +73,7 @@
       }
     },
     "changelog": "Обновлена формулировка лимита устройств (убрано слово «слоты»)."
-  }
+  },
+  "signatureAlg": "ed25519",
+  "signature": "6VHqRDl4KVP2OJtkcCvbGpz4xZwMLQERUpT2tId9A67dwnhqZjNq7QximAMGwnLG7bXM6tsKSRGueercX3vnCQ=="
 }
