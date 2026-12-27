@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T14:20:04.320Z",
+  "updatedAt": "2026-12-27T14:21:14.658Z",
   "android": {
-    "versionCode": 20119,
-    "versionName": "2.1.19",
-    "url": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.19-universal.apk?v=20119",
-    "apkUrl": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.19-arm64-v8a.apk?v=20119",
-    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/android-v2.1.19/selykvpn-2.1.19-universal.apk",
+    "versionCode": 20120,
+    "versionName": "2.1.20",
+    "url": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.20-universal.apk?v=20120",
+    "apkUrl": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.20-arm64-v8a.apk?v=20120",
+    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/android-v2.1.20/selykvpn-2.1.20-universal.apk",
     "abiUrls": {
-      "arm64-v8a": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.19-arm64-v8a.apk?v=20119",
-      "armeabi-v7a": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.19-armeabi-v7a.apk?v=20119",
-      "x86_64": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.19-x86_64.apk?v=20119"
+      "arm64-v8a": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.20-arm64-v8a.apk?v=20120",
+      "armeabi-v7a": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.20-armeabi-v7a.apk?v=20120",
+      "x86_64": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.20-x86_64.apk?v=20120"
     },
-    "sha256": "93aa260e8f03fa2144f967badc04092feebfe8bc7e07f6e03b84a9b6d5808aed",
+    "sha256": "0eeebee771c14bf8208b1011ea65cf49f39cbe11d8d9fbe231c17696df6ed303",
     "abiSha256": {
-      "arm64-v8a": "f1b4f885b852e7b40d6f22540ab133cf3b2afe6a53306d8266b665e1db4fbd5e",
-      "armeabi-v7a": "3972c3db7364df5c4eac8dfad29bb34585d4b62cec0fe04dc4ffbc1094c7b5d2",
-      "x86_64": "5a2520879e967b8a8503847dda94ff812cbea3b9e0978a5c751593a9ec4bf70c"
+      "arm64-v8a": "9c7912c16ca307896fa4df585905dec46893de3fe816c9745bfc886bf582b098",
+      "armeabi-v7a": "403314f51b4d2d1ece619bcaa913722577bbb09a442efa8bc704a98fd3f41766",
+      "x86_64": "b806cbe8a3d1512f67b448cad0e410f14a2d4f387f5ea45d01dc70c4080cdafd"
     },
-    "changelog": "Обновлены ядра core-go и libxray, Ed25519-проверка обновлений, улучшена защита и стабильность"
+    "changelog": "Новое ядро libxray (routeRace + firstroute), subscriptionToken, PingSlots, пинг секции, обновление на Home, выбор сервера на адрес + QUICSink, Kill Switch (ОС) и backoff"
   },
   "macos": {
     "versionCode": 50,
@@ -75,5 +75,5 @@
     "changelog": "Быстрый пинг (pingSlots + routeRace), fast-start auto-select, Kill Switch (nftables с Tailscale), выбор сервера на адрес + QUICSink, обновление на Home, пинг секции, subscriptionToken"
   },
   "signatureAlg": "ed25519",
-  "signature": "o6WADn/p/DibkSE1Leavva+SLX14JmPRrpnXOMXExtzQCD58vGQV9Nbf0oxxFeM38LvEHdH/to9jZZ5NWiYhCQ=="
+  "signature": "IRu3ZbskpqmTsug8mxaG4oV506TrdDMsNykszme5m69K5evRM/KRpKQNxaQIsL2ktof9S7pHJhF8SOx4scXMAA=="
 }
