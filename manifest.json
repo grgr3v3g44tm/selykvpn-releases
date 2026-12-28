@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T16:56:54.668Z",
+  "updatedAt": "2026-12-28T16:58:52.808Z",
   "android": {
     "versionCode": 20121,
     "versionName": "2.1.21",
@@ -37,43 +37,43 @@
     "changelog": "Обновление 1.5.40 для Windows 10/11 (x64)."
   },
   "linux": {
-    "versionCode": 51,
-    "versionName": "1.5.39",
-    "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.39-amd64.deb?v=51",
-    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/linux-v1.5.39/SelykVPN-Setup-1.5.39-amd64.deb",
-    "sha256": "514370724417694f43c0a2452cf8c6b10343472804edfc6f2f63bbffd3405f79",
-    "rpmUrl": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.39-x86_64.rpm?v=51",
-    "rpmFallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/linux-v1.5.39/SelykVPN-Setup-1.5.39-x86_64.rpm",
-    "rpmSha256": "31d06b84afeac51eeecd25d12207897fb054b55f9102cadf222a5f120e91fa55",
-    "tarUrl": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Linux-1.5.39-amd64.tar.gz?v=51",
-    "tarFallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/linux-v1.5.39/SelykVPN-Linux-1.5.39-amd64.tar.gz",
-    "tarSha256": "fc3c4a33a0e75ae37e786c3b52d718124df067711b087e1dc753603bed842bba",
+    "versionCode": 52,
+    "versionName": "1.5.40",
+    "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.40-amd64.deb?v=52",
+    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/linux-v1.5.40/SelykVPN-Setup-1.5.40-amd64.deb",
+    "sha256": "27a03a8858de024795b5b1490b36efdcc50d4b7ec10380387f45860c5049f7d8",
+    "rpmUrl": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.40-x86_64.rpm?v=52",
+    "rpmFallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/linux-v1.5.40/SelykVPN-Setup-1.5.40-x86_64.rpm",
+    "rpmSha256": "560a8e5795787521041a948d8bfd1285ff47251345b42b39aef118148cfd1c1b",
+    "tarUrl": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Linux-1.5.40-amd64.tar.gz?v=52",
+    "tarFallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/linux-v1.5.40/SelykVPN-Linux-1.5.40-amd64.tar.gz",
+    "tarSha256": "9f5f159e5857f928ada9ae75777fb249ef1833df46fa272f84975b425eb57fae",
     "archUrls": {
       "amd64": {
-        "deb": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.39-amd64.deb?v=51",
-        "rpm": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.39-x86_64.rpm?v=51",
-        "tar": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Linux-1.5.39-amd64.tar.gz?v=51"
+        "deb": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.40-amd64.deb?v=52",
+        "rpm": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.40-x86_64.rpm?v=52",
+        "tar": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Linux-1.5.40-amd64.tar.gz?v=52"
       },
       "arm64": {
-        "deb": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.39-arm64.deb?v=51",
-        "rpm": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.39-aarch64.rpm?v=51",
-        "tar": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Linux-1.5.39-arm64.tar.gz?v=51"
+        "deb": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.40-arm64.deb?v=52",
+        "rpm": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.40-aarch64.rpm?v=52",
+        "tar": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Linux-1.5.40-arm64.tar.gz?v=52"
       }
     },
     "archSha256": {
       "amd64": {
-        "deb": "514370724417694f43c0a2452cf8c6b10343472804edfc6f2f63bbffd3405f79",
-        "rpm": "31d06b84afeac51eeecd25d12207897fb054b55f9102cadf222a5f120e91fa55",
-        "tar": "fc3c4a33a0e75ae37e786c3b52d718124df067711b087e1dc753603bed842bba"
+        "deb": "27a03a8858de024795b5b1490b36efdcc50d4b7ec10380387f45860c5049f7d8",
+        "rpm": "560a8e5795787521041a948d8bfd1285ff47251345b42b39aef118148cfd1c1b",
+        "tar": "9f5f159e5857f928ada9ae75777fb249ef1833df46fa272f84975b425eb57fae"
       },
       "arm64": {
-        "deb": "c147a94202619efab90eaada2182415587a4f3b280a5ec3cbc1fa56d4a5cc980",
-        "rpm": "e1ddb001d96fb27a4fd8b56f2e5fd566c7f6ce0b68b29bf2fe4e7525f748e7cf",
-        "tar": "cd4f24a9437b4e1855fcf174c0e80ae48cfff1ffd688bb13e33463d1a0463293"
+        "deb": "9e0a1a58f2829d08073f9e7068562770709937b0aa848e55f2fbd86e7a0306b6",
+        "rpm": "2804e1f483375449b558678a2c76e4aa440aad83a3cc7e903ab209c0858330d9",
+        "tar": "9690d5093c4eee678ac6fe41cb8e2c98b5507d9f0f83e5925b858c9a6ce80a91"
       }
     },
-    "changelog": "Обновлена формулировка лимита устройств (убрано слово «слоты»)."
+    "changelog": "Обновление 1.5.40 для Linux (amd64 / arm64: .deb, .rpm, .tar.gz)."
   },
   "signatureAlg": "ed25519",
-  "signature": "rN2HRTdNalUCpxgR5mCtD0l4EwcL2LeFnEC+oFzQS7pf1cL7e7hxW5ZdumTW4yaNiD1pGpFMI8zdxGHY3I0gDQ=="
+  "signature": "NjKRgDnuXjz5Dn5omuFCtL/rd+e5tEitEsBth50SmRe7HPg2ts1Sz9Nrepz+m+vefmW/LBocxVbhJTYkp3/ZAg=="
 }
