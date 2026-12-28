@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T16:53:42.616Z",
+  "updatedAt": "2026-12-28T16:56:54.668Z",
   "android": {
     "versionCode": 20121,
     "versionName": "2.1.21",
@@ -29,12 +29,12 @@
     "changelog": "Обновление 1.5.40 для macOS (Universal: Apple Silicon и Intel)."
   },
   "windows": {
-    "versionCode": 51,
-    "versionName": "1.5.39",
-    "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.39.exe?v=51",
-    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/windows-v1.5.39/SelykVPN-Setup-1.5.39.exe",
-    "sha256": "b085f81702dcbd5e4cebbe90c7aace2214a8bdeb821fa75734b43b6df1160e32",
-    "changelog": "Обновлена формулировка лимита устройств (убрано слово «слоты»)."
+    "versionCode": 52,
+    "versionName": "1.5.40",
+    "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.40.exe?v=52",
+    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/windows-v1.5.40/SelykVPN-Setup-1.5.40.exe",
+    "sha256": "cfad237dd8d26dff1d488258b984c3f59e3a3ac9121942f060bd9cf78dcc8a24",
+    "changelog": "Обновление 1.5.40 для Windows 10/11 (x64)."
   },
   "linux": {
     "versionCode": 51,
@@ -75,5 +75,5 @@
     "changelog": "Обновлена формулировка лимита устройств (убрано слово «слоты»)."
   },
   "signatureAlg": "ed25519",
-  "signature": "bZBCR4t4HIOhfU/k8gz9n1bce9mj8aRrV+4nLfDgsE9IMIMu2Vh9CgJRhhVvbQ2v8KQZqXzUvT+akVZhdorCBA=="
+  "signature": "rN2HRTdNalUCpxgR5mCtD0l4EwcL2LeFnEC+oFzQS7pf1cL7e7hxW5ZdumTW4yaNiD1pGpFMI8zdxGHY3I0gDQ=="
 }
