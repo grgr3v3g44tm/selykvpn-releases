@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T16:45:17.322Z",
+  "updatedAt": "2026-12-28T16:53:42.616Z",
   "android": {
     "versionCode": 20121,
     "versionName": "2.1.21",
@@ -21,12 +21,12 @@
     "changelog": "Возвращена терминология «Свободный доступ» / «Free Access», убраны VK TURN / WireGuard / DTLS / «Премиум» / «слоты» из пользовательского интерфейса."
   },
   "macos": {
-    "versionCode": 51,
-    "versionName": "1.5.39",
-    "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.39.pkg?v=51",
-    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/macos-v1.5.39/SelykVPN-Setup-1.5.39.pkg",
-    "sha256": "227abc99aa745b7151d3151ef7629e9eb41b5cf8850cded6ce8815693d1c277c",
-    "changelog": "Обновлена формулировка лимита устройств (убрано слово «слоты»)."
+    "versionCode": 52,
+    "versionName": "1.5.40",
+    "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.40.pkg?v=52",
+    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/macos-v1.5.40/SelykVPN-Setup-1.5.40.pkg",
+    "sha256": "955b959380f1adce32ee598e718f4e7be233ed349f0506e132b5223a6aeff0b3",
+    "changelog": "Обновление 1.5.40 для macOS (Universal: Apple Silicon и Intel)."
   },
   "windows": {
     "versionCode": 51,
@@ -75,5 +75,5 @@
     "changelog": "Обновлена формулировка лимита устройств (убрано слово «слоты»)."
   },
   "signatureAlg": "ed25519",
-  "signature": "MByN7+SP3QqmG9ao4Ib/CZW1DLYsfm58t9X3VypP8R2xbtE0Kx2o0VGSQnf82qxTcC87NlSN7P9PanHD1HsPCA=="
+  "signature": "bZBCR4t4HIOhfU/k8gz9n1bce9mj8aRrV+4nLfDgsE9IMIMu2Vh9CgJRhhVvbQ2v8KQZqXzUvT+akVZhdorCBA=="
 }
