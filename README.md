@@ -10,7 +10,7 @@
 
 > Основной Telegram-бот и Mini App: [@selykvpn_bot](https://t.me/selykvpn_bot) (`https://tgapp.selykvpn.xyz`)
 
-> Последнее обновление: `2026-12-31T15:37:28.877Z` *(файл генерируется автоматически при публикации релиза)*
+> Последнее обновление: `2026-12-31T15:37:31.600Z` *(файл генерируется автоматически при публикации релиза)*
 
 ---
 
@@ -33,12 +33,12 @@
 ## 💻 Desktop: Windows, macOS и Linux
 
 ### Windows 10 / 11 (x64)
-- **Версия**: `v1.5.40` (сборка `52`)
-- **Страница релиза**: [`windows-v1.5.40`](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/tag/windows-v1.5.40)
-- **Установщик (CDN)**: [`SelykVPN-Setup-1.5.40.exe`](https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.40.exe?v=52)
-- **Резерв (GitHub)**: [Скачать с GitHub](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/windows-v1.5.40/SelykVPN-Setup-1.5.40.exe)
-- **SHA-256**: `cfad237dd8d26dff1d488258b984c3f59e3a3ac9121942f060bd9cf78dcc8a24`
-- **Контрольные суммы**: [`SHA256SUMS.txt`](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/windows-v1.5.40/SHA256SUMS.txt) · [VirusTotal](https://www.virustotal.com/gui/file/cfad237dd8d26dff1d488258b984c3f59e3a3ac9121942f060bd9cf78dcc8a24)
+- **Версия**: `v1.5.41` (сборка `53`)
+- **Страница релиза**: [`windows-v1.5.41`](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/tag/windows-v1.5.41)
+- **Установщик (CDN)**: [`SelykVPN-Setup-1.5.41.exe`](https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.41.exe?v=53)
+- **Резерв (GitHub)**: [Скачать с GitHub](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/windows-v1.5.41/SelykVPN-Setup-1.5.41.exe)
+- **SHA-256**: `2846c99bb6829b7eaa1ab8c90a23aaa6622f104fc7c54d6b8b045f75200c5f01`
+- **Контрольные суммы**: [`SHA256SUMS.txt`](https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/windows-v1.5.41/SHA256SUMS.txt) · [VirusTotal](https://www.virustotal.com/gui/file/2846c99bb6829b7eaa1ab8c90a23aaa6622f104fc7c54d6b8b045f75200c5f01)
 
 ### macOS (Universal 2: Apple Silicon и Intel)
 - **Версия**: `v1.5.41` (сборка `53`)
@@ -79,5 +79,5 @@ shasum -a 256 SelykVPN-Setup-1.5.41.pkg
 ```
 ```powershell
 # Windows PowerShell
-Get-FileHash .\SelykVPN-Setup-1.5.40.exe -Algorithm SHA256
+Get-FileHash .\SelykVPN-Setup-1.5.41.exe -Algorithm SHA256
 ```
