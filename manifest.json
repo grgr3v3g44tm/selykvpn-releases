@@ -1,49 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T15:37:53.594Z",
+  "updatedAt": "2026-12-31T16:45:48.464Z",
   "android": {
-    "versionCode": 20122,
-    "versionName": "2.1.22",
-    "url": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.22-universal.apk?v=20122",
-    "apkUrl": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.22-arm64-v8a.apk?v=20122",
-    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/android-v2.1.22/selykvpn-2.1.22-universal.apk",
+    "versionCode": 20123,
+    "versionName": "2.1.23",
+    "url": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.23-universal.apk",
+    "apkUrl": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.23-arm64-v8a.apk?v=20123",
+    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/android-v2.1.23/selykvpn-2.1.23-universal.apk",
     "abiUrls": {
-      "arm64-v8a": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.22-arm64-v8a.apk?v=20122",
-      "armeabi-v7a": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.22-armeabi-v7a.apk?v=20122",
-      "x86_64": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.22-x86_64.apk?v=20122"
+      "arm64-v8a": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.23-arm64-v8a.apk",
+      "armeabi-v7a": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.23-armeabi-v7a.apk",
+      "x86_64": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.23-x86_64.apk"
     },
-    "sha256": "ab21d79a6fd67a88b7d0cabdbc24996a92b5908b70829897a361d22aa25da9b6",
+    "sha256": "a2c4df54798613da1f50fe24786d557933aa82029230f974a4dbb7db67415c0f",
     "abiSha256": {
-      "arm64-v8a": "5e1b65d14a22057f3de3ed5f6f20bade130810b989c1baf8099437e64199d019",
-      "armeabi-v7a": "c6de64ee52c53ae97a81e10b85d2c72e80f5d8e1a2aadfa636bf92588475e507",
-      "x86_64": "3ce1883ae50fc955fa63c87941189a38a4fca7ca339ddff29e8429eeaf6a4f67"
+      "arm64-v8a": "6955da83fcb488fe4aef6521740f8b9ae91674736d93bae46aa477030c2bea4f",
+      "armeabi-v7a": "082cf2a32417db7b177595564ee2bafe612afbd6ef8590ccc2061c6fda092f4c",
+      "x86_64": "405082bddc6e8db79b8c9ea7bcbe424e0fe34287af3fe082adc08215deb0fd0c"
     },
-    "changelog": "Обновление 2.1.22 для Android.",
+    "changelog": "Обновление 2.1.23 для Android и TV: усиленная защита ядра и Свободного доступа, адаптивная память для TV, проверка подписи геоданных.",
+    "version": "2.1.23",
+    "updatedAt": "2026-12-31T16:45:48.464Z",
+    "size": 68842211,
     "signatureAlg": "ed25519",
     "signatureVersion": 2,
-    "signature": "hSWnSO7K78Qq3j4vlYOTGRh97dRJ836Rl9tz4vNw8BYcoxdf/MlW2tcUOM6+ByZHk+Pdw4CBuVFfJkGUDfmoBA=="
+    "signature": "AVYS6TgFF0B9dCX5AyxEpMeEUo5432pMls02OiA2BeZy9iHdN4FoKud/wqV7GXgEwTTO5OohFpSA60VsThLcDA=="
   },
   "macos": {
-    "versionCode": 53,
-    "versionName": "1.5.41",
-    "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.41.pkg?v=53",
-    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/macos-v1.5.41/SelykVPN-Setup-1.5.41.pkg",
-    "sha256": "e06a17eaafe25478d80443e6db4f1e870f8d864f005e900cd42dfbe17a94bb29",
-    "changelog": "Обновление 1.5.41 для macOS (Universal: Apple Silicon и Intel).",
+    "versionCode": 54,
+    "versionName": "1.5.42",
+    "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.42.pkg",
+    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/macos-v1.5.42/SelykVPN-Setup-1.5.42.pkg",
+    "sha256": "9c36e61efc7704e395f78a34e95d54762b76dc11ac60cb87ffd3f9085007f40f",
+    "changelog": "Обновление 1.5.42 для macOS (Universal: Apple Silicon и Intel): исправление DNS/PF/DoT, устойчивость при 403, проверка подписи геоданных.",
+    "version": "1.5.42",
+    "updatedAt": "2026-12-31T16:45:48.464Z",
+    "size": 44725937,
     "signatureAlg": "ed25519",
     "signatureVersion": 2,
-    "signature": "YWIeGnd7nkK5IWKHIy85kMWdjmX6Ae7Tj2wAs4HrnTS4vnIh3f4qH7l6f8b0MnXYuEIMIM4Kc02L1R7HATHiCw=="
+    "signature": "qiRg2r7m1WqV2zOU//YyBcr2YOGh+esBOZddxnlGfB8GMMOrj6z7UCLluQ8opWbm1AMAIakZKwja6thQSBHKBw=="
   },
   "windows": {
-    "versionCode": 53,
-    "versionName": "1.5.41",
-    "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.41.exe?v=53",
-    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/windows-v1.5.41/SelykVPN-Setup-1.5.41.exe",
-    "sha256": "2846c99bb6829b7eaa1ab8c90a23aaa6622f104fc7c54d6b8b045f75200c5f01",
-    "changelog": "Обновление 1.5.41 для Windows 10/11 (x64).",
+    "versionCode": 54,
+    "versionName": "1.5.42",
+    "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.42.exe",
+    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/windows-v1.5.42/SelykVPN-Setup-1.5.42.exe",
+    "sha256": "1abdf0ae5bc3ed40235397b312ca4315caf1af738c0e978306665e6a285dd77c",
+    "changelog": "Обновление 1.5.42 для Windows x64: исправления IPC/RDP/403, проверка подписи геоданных, очистка предупреждений интерфейса.",
+    "version": "1.5.42",
+    "updatedAt": "2026-12-31T16:45:48.464Z",
+    "size": 29910827,
     "signatureAlg": "ed25519",
     "signatureVersion": 2,
-    "signature": "mCPgYpYQbtezAGd2nSIdtO+6QxZA4Z5wbBmsnAqiXUn73LciYt6WhA7s0RoZJwmgnhmsl6kkBbW3fD3pWEnCDw=="
+    "signature": "Nk9slat+llL9Q3TCESIcuq5H0dFD49SGhqkoj3+pKUishKL7lC9DxVgYOj9Qi1I7FoD/DPi2eu6XvUUKEGiLCg=="
   },
   "linux": {
     "versionCode": 52,
@@ -87,5 +96,5 @@
     "signature": "/R5GuXMeECNrwzPUcE7EhkgWbyQed2oRNSyUkAT95brUYREeLwcWtocXsbrmgKteMQIRZ8toEnsMqnYxfIjJBQ=="
   },
   "signatureAlg": "ed25519",
-  "signature": "1x7e99ixHD7x6yUGcyZOVYBFCigem5ef4YEYSPlA6OHo+63lW0DHSb1CJeKBux/4PA3lD4tLdZD3I8xb+8l/Dg=="
+  "signature": "B6+WLGgXtKOtsKS0UWgTNYT27lYcf3RpasIlXQsUGjYm8QQfpvle7sEp5Ml+9AZPVugq9r1gQJEJ33o8b9wKDg=="
 }
