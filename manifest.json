@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T16:58:52.808Z",
+  "updatedAt": "2026-12-31T15:37:28.877Z",
   "android": {
     "versionCode": 20121,
     "versionName": "2.1.21",
@@ -18,15 +18,21 @@
       "armeabi-v7a": "16dd84b4b45837b0894215c4f5acd00c27490cba5b0dbdc9b1ff54cb3339e374",
       "x86_64": "7c5ec921dd205481013da42d0f24508e56d97b66d8de944ea79ebf0389ea7ad1"
     },
-    "changelog": "Возвращена терминология «Свободный доступ» / «Free Access», убраны VK TURN / WireGuard / DTLS / «Премиум» / «слоты» из пользовательского интерфейса."
+    "changelog": "Возвращена терминология «Свободный доступ» / «Free Access», убраны VK TURN / WireGuard / DTLS / «Премиум» / «слоты» из пользовательского интерфейса.",
+    "signatureAlg": "ed25519",
+    "signatureVersion": 2,
+    "signature": "/eB0EHQ3P865Xst3OpcBkIFx/iOn86UkWnu1SxvKO30quhkt9qM0GcARZaZyxzoJ5N/4uLenVucNJPklrkePAQ=="
   },
   "macos": {
-    "versionCode": 52,
-    "versionName": "1.5.40",
-    "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.40.pkg?v=52",
-    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/macos-v1.5.40/SelykVPN-Setup-1.5.40.pkg",
-    "sha256": "955b959380f1adce32ee598e718f4e7be233ed349f0506e132b5223a6aeff0b3",
-    "changelog": "Обновление 1.5.40 для macOS (Universal: Apple Silicon и Intel)."
+    "versionCode": 53,
+    "versionName": "1.5.41",
+    "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.41.pkg?v=53",
+    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/macos-v1.5.41/SelykVPN-Setup-1.5.41.pkg",
+    "sha256": "e06a17eaafe25478d80443e6db4f1e870f8d864f005e900cd42dfbe17a94bb29",
+    "changelog": "Обновление 1.5.41 для macOS (Universal: Apple Silicon и Intel).",
+    "signatureAlg": "ed25519",
+    "signatureVersion": 2,
+    "signature": "YWIeGnd7nkK5IWKHIy85kMWdjmX6Ae7Tj2wAs4HrnTS4vnIh3f4qH7l6f8b0MnXYuEIMIM4Kc02L1R7HATHiCw=="
   },
   "windows": {
     "versionCode": 52,
@@ -34,7 +40,10 @@
     "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.40.exe?v=52",
     "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/windows-v1.5.40/SelykVPN-Setup-1.5.40.exe",
     "sha256": "cfad237dd8d26dff1d488258b984c3f59e3a3ac9121942f060bd9cf78dcc8a24",
-    "changelog": "Обновление 1.5.40 для Windows 10/11 (x64)."
+    "changelog": "Обновление 1.5.40 для Windows 10/11 (x64).",
+    "signatureAlg": "ed25519",
+    "signatureVersion": 2,
+    "signature": "RLE+MzcWkb/nZ58+r4Y1ANUY8aXGTROeSL3lOy0A4A+yH6l/dueGFDaNoD8krYXixHhO+z8hrlDCKAdUTlfaDg=="
   },
   "linux": {
     "versionCode": 52,
@@ -72,8 +81,11 @@
         "tar": "9690d5093c4eee678ac6fe41cb8e2c98b5507d9f0f83e5925b858c9a6ce80a91"
       }
     },
-    "changelog": "Обновление 1.5.40 для Linux (amd64 / arm64: .deb, .rpm, .tar.gz)."
+    "changelog": "Обновление 1.5.40 для Linux (amd64 / arm64: .deb, .rpm, .tar.gz).",
+    "signatureAlg": "ed25519",
+    "signatureVersion": 2,
+    "signature": "/R5GuXMeECNrwzPUcE7EhkgWbyQed2oRNSyUkAT95brUYREeLwcWtocXsbrmgKteMQIRZ8toEnsMqnYxfIjJBQ=="
   },
   "signatureAlg": "ed25519",
-  "signature": "NjKRgDnuXjz5Dn5omuFCtL/rd+e5tEitEsBth50SmRe7HPg2ts1Sz9Nrepz+m+vefmW/LBocxVbhJTYkp3/ZAg=="
+  "signature": "l0MUfV2blbwWzvaPmSnHoEfBbyQBWZVI0Kk29K8KDOUeDtNaf3Gy+K0gYYY148A3FwwefJg7z9FJYoV+LArvAA=="
 }
