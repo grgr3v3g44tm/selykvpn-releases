@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T15:37:31.600Z",
+  "updatedAt": "2026-12-31T15:37:53.594Z",
   "android": {
-    "versionCode": 20121,
-    "versionName": "2.1.21",
-    "url": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.21-universal.apk?v=20121",
-    "apkUrl": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.21-arm64-v8a.apk?v=20121",
-    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/android-v2.1.21/selykvpn-2.1.21-universal.apk",
+    "versionCode": 20122,
+    "versionName": "2.1.22",
+    "url": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.22-universal.apk?v=20122",
+    "apkUrl": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.22-arm64-v8a.apk?v=20122",
+    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/android-v2.1.22/selykvpn-2.1.22-universal.apk",
     "abiUrls": {
-      "arm64-v8a": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.21-arm64-v8a.apk?v=20121",
-      "armeabi-v7a": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.21-armeabi-v7a.apk?v=20121",
-      "x86_64": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.21-x86_64.apk?v=20121"
+      "arm64-v8a": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.22-arm64-v8a.apk?v=20122",
+      "armeabi-v7a": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.22-armeabi-v7a.apk?v=20122",
+      "x86_64": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.22-x86_64.apk?v=20122"
     },
-    "sha256": "7eb189b2243ef08ef37db1a36765138da92455183f47c1d220df7becc9f8463e",
+    "sha256": "ab21d79a6fd67a88b7d0cabdbc24996a92b5908b70829897a361d22aa25da9b6",
     "abiSha256": {
-      "arm64-v8a": "b74e6a8f956686cca4ac437202f65ee58f2983b16d28d73ca8167f88866b52f8",
-      "armeabi-v7a": "16dd84b4b45837b0894215c4f5acd00c27490cba5b0dbdc9b1ff54cb3339e374",
-      "x86_64": "7c5ec921dd205481013da42d0f24508e56d97b66d8de944ea79ebf0389ea7ad1"
+      "arm64-v8a": "5e1b65d14a22057f3de3ed5f6f20bade130810b989c1baf8099437e64199d019",
+      "armeabi-v7a": "c6de64ee52c53ae97a81e10b85d2c72e80f5d8e1a2aadfa636bf92588475e507",
+      "x86_64": "3ce1883ae50fc955fa63c87941189a38a4fca7ca339ddff29e8429eeaf6a4f67"
     },
-    "changelog": "Возвращена терминология «Свободный доступ» / «Free Access», убраны VK TURN / WireGuard / DTLS / «Премиум» / «слоты» из пользовательского интерфейса.",
+    "changelog": "Обновление 2.1.22 для Android.",
     "signatureAlg": "ed25519",
     "signatureVersion": 2,
-    "signature": "/eB0EHQ3P865Xst3OpcBkIFx/iOn86UkWnu1SxvKO30quhkt9qM0GcARZaZyxzoJ5N/4uLenVucNJPklrkePAQ=="
+    "signature": "hSWnSO7K78Qq3j4vlYOTGRh97dRJ836Rl9tz4vNw8BYcoxdf/MlW2tcUOM6+ByZHk+Pdw4CBuVFfJkGUDfmoBA=="
   },
   "macos": {
     "versionCode": 53,
@@ -87,5 +87,5 @@
     "signature": "/R5GuXMeECNrwzPUcE7EhkgWbyQed2oRNSyUkAT95brUYREeLwcWtocXsbrmgKteMQIRZ8toEnsMqnYxfIjJBQ=="
   },
   "signatureAlg": "ed25519",
-  "signature": "pHcWCZfPjxlX9ookQt0XepP3hgDqw+IXr9Cr+ZDauFKruGLyx7BdZD0YaMyptPPxF7/jzgr5xXJXbl8PjOnAAA=="
+  "signature": "1x7e99ixHD7x6yUGcyZOVYBFCigem5ef4YEYSPlA6OHo+63lW0DHSb1CJeKBux/4PA3lD4tLdZD3I8xb+8l/Dg=="
 }
