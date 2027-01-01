@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T17:01:28.551Z",
+  "updatedAt": "2027-01-01T20:34:47.428Z",
   "android": {
     "versionCode": 20123,
     "versionName": "2.1.23",
@@ -27,18 +27,15 @@
     "signature": "AVYS6TgFF0B9dCX5AyxEpMeEUo5432pMls02OiA2BeZy9iHdN4FoKud/wqV7GXgEwTTO5OohFpSA60VsThLcDA=="
   },
   "macos": {
-    "versionCode": 54,
-    "versionName": "1.5.42",
-    "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.42.pkg",
-    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/macos-v1.5.42/SelykVPN-Setup-1.5.42.pkg",
-    "sha256": "9c36e61efc7704e395f78a34e95d54762b76dc11ac60cb87ffd3f9085007f40f",
-    "changelog": "Обновление 1.5.42 для macOS (Universal: Apple Silicon и Intel): исправление DNS/PF/DoT, устойчивость при 403, проверка подписи геоданных.",
-    "version": "1.5.42",
-    "updatedAt": "2026-12-31T16:45:48.464Z",
-    "size": 44725937,
+    "versionCode": 55,
+    "versionName": "1.5.43",
+    "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.43.pkg?v=55",
+    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/macos-v1.5.43/SelykVPN-Setup-1.5.43.pkg",
+    "sha256": "0ef21b83bb7d20355d72f05648dd4f5eaa5e2dd01fb02faf72a3871c9e4ee535",
+    "changelog": "Обновление 1.5.43 для macOS (Universal: Apple Silicon и Intel).",
     "signatureAlg": "ed25519",
     "signatureVersion": 2,
-    "signature": "qiRg2r7m1WqV2zOU//YyBcr2YOGh+esBOZddxnlGfB8GMMOrj6z7UCLluQ8opWbm1AMAIakZKwja6thQSBHKBw=="
+    "signature": "VqdKBocouaM+9S7LFe0ZWz0uNTJE48zUarDFsqlSBYSdT7lxKfBj8X655YkAmai5HEi1D/eYjciC5R9YA+P1DQ=="
   },
   "windows": {
     "versionCode": 54,
@@ -96,5 +93,5 @@
     "signature": "a/f4pKQdg7324aGI3/zTVFMxXRsnafmRvQvuXHLGH9m7bEM4jdaogSPDKRN8JuLCppINdqrSdtv8I54t4KGqAg=="
   },
   "signatureAlg": "ed25519",
-  "signature": "fuubgPMEXvNwxUTo3JgrlaN4T7i5kLAO3rvF41R3rTJ+BWqSe4NhnjTpD4ZLuqR7MI41jeJO4wYXS+hzo83zBw=="
+  "signature": "TMEzhpVEJezz36mwYf+D8kdfs9k40u5YGPsmWRmkIFqSTf7hMh3m2nYuQBCsKLZJH+uJ9aR7d5nAylhxyDyZDA=="
 }
