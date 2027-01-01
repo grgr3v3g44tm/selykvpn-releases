@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T20:34:47.428Z",
+  "updatedAt": "2027-01-01T20:46:27.660Z",
   "android": {
     "versionCode": 20123,
     "versionName": "2.1.23",
@@ -38,18 +38,15 @@
     "signature": "VqdKBocouaM+9S7LFe0ZWz0uNTJE48zUarDFsqlSBYSdT7lxKfBj8X655YkAmai5HEi1D/eYjciC5R9YA+P1DQ=="
   },
   "windows": {
-    "versionCode": 54,
-    "versionName": "1.5.42",
-    "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.42.exe",
-    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/windows-v1.5.42/SelykVPN-Setup-1.5.42.exe",
-    "sha256": "1abdf0ae5bc3ed40235397b312ca4315caf1af738c0e978306665e6a285dd77c",
-    "changelog": "Обновление 1.5.42 для Windows x64: исправления IPC/RDP/403, проверка подписи геоданных, очистка предупреждений интерфейса.",
-    "version": "1.5.42",
-    "updatedAt": "2026-12-31T16:45:48.464Z",
-    "size": 29910827,
+    "versionCode": 55,
+    "versionName": "1.5.43",
+    "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.43.exe?v=55",
+    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/windows-v1.5.43/SelykVPN-Setup-1.5.43.exe",
+    "sha256": "be294ee898fce5e821100f2af318c2d09426aeaa317bf66f434f702aff79cfd4",
+    "changelog": "Обновление 1.5.43 для Windows 10/11 (x64).",
     "signatureAlg": "ed25519",
     "signatureVersion": 2,
-    "signature": "Nk9slat+llL9Q3TCESIcuq5H0dFD49SGhqkoj3+pKUishKL7lC9DxVgYOj9Qi1I7FoD/DPi2eu6XvUUKEGiLCg=="
+    "signature": "Kxag/lH54nxBFBQo+GRUs9l6owLuQPoTaM5Ncq/MJFLSdy6nLqd1e8Xh07MS5gO3kM/GS2T9t9YdFVDCsG1RDg=="
   },
   "linux": {
     "versionCode": 54,
@@ -93,5 +90,5 @@
     "signature": "a/f4pKQdg7324aGI3/zTVFMxXRsnafmRvQvuXHLGH9m7bEM4jdaogSPDKRN8JuLCppINdqrSdtv8I54t4KGqAg=="
   },
   "signatureAlg": "ed25519",
-  "signature": "TMEzhpVEJezz36mwYf+D8kdfs9k40u5YGPsmWRmkIFqSTf7hMh3m2nYuQBCsKLZJH+uJ9aR7d5nAylhxyDyZDA=="
+  "signature": "vRXkQ8S2HU5SIIC7UMl3NkskA5ej+CpHQZSm1W1bihXRHXE5vbOsUT7OHiyJ97Z2UpEkPcKQXSExHKipMU7ZAg=="
 }
