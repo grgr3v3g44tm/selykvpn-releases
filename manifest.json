@@ -1,30 +1,27 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T20:46:27.660Z",
+  "updatedAt": "2027-01-01T20:51:29.416Z",
   "android": {
-    "versionCode": 20123,
-    "versionName": "2.1.23",
-    "url": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.23-universal.apk",
-    "apkUrl": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.23-arm64-v8a.apk?v=20123",
-    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/android-v2.1.23/selykvpn-2.1.23-universal.apk",
+    "versionCode": 20124,
+    "versionName": "2.1.24",
+    "url": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.24-universal.apk?v=20124",
+    "apkUrl": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.24-arm64-v8a.apk?v=20124",
+    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/android-v2.1.24/selykvpn-2.1.24-universal.apk",
     "abiUrls": {
-      "arm64-v8a": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.23-arm64-v8a.apk",
-      "armeabi-v7a": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.23-armeabi-v7a.apk",
-      "x86_64": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.23-x86_64.apk"
+      "arm64-v8a": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.24-arm64-v8a.apk?v=20124",
+      "armeabi-v7a": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.24-armeabi-v7a.apk?v=20124",
+      "x86_64": "https://cdn-1.selykvpn.xyz/apps/selykvpn-2.1.24-x86_64.apk?v=20124"
     },
-    "sha256": "a2c4df54798613da1f50fe24786d557933aa82029230f974a4dbb7db67415c0f",
+    "sha256": "8c39dd79dd1ddd5b08896befd7664e7e0a76437e415b5ae3f1b0979034cf6cca",
     "abiSha256": {
-      "arm64-v8a": "6955da83fcb488fe4aef6521740f8b9ae91674736d93bae46aa477030c2bea4f",
-      "armeabi-v7a": "082cf2a32417db7b177595564ee2bafe612afbd6ef8590ccc2061c6fda092f4c",
-      "x86_64": "405082bddc6e8db79b8c9ea7bcbe424e0fe34287af3fe082adc08215deb0fd0c"
+      "arm64-v8a": "7a57085f952c86fa49ef5e473f5febdbdddf22f654c863f83921acc52c8a6bd5",
+      "armeabi-v7a": "8357371a7a5a9b421dfdee91b2d5d00a3882be43d752d8153ec56149480c8259",
+      "x86_64": "44b3f0203c458c87fd2b49d374feb026177c9236625bd35949f081b5462b6177"
     },
-    "changelog": "Обновление 2.1.23 для Android и TV: усиленная защита ядра и Свободного доступа, адаптивная память для TV, проверка подписи геоданных.",
-    "version": "2.1.23",
-    "updatedAt": "2026-12-31T16:45:48.464Z",
-    "size": 68842211,
+    "changelog": "Обновление 2.1.24 для Android.",
     "signatureAlg": "ed25519",
     "signatureVersion": 2,
-    "signature": "AVYS6TgFF0B9dCX5AyxEpMeEUo5432pMls02OiA2BeZy9iHdN4FoKud/wqV7GXgEwTTO5OohFpSA60VsThLcDA=="
+    "signature": "CoH6vmcpOxRxqb74eT+gl4YIn1a3X6uTb3/x2ov72kT9hmpHWOB6wUCKHehl8rxM6MHdqsKVAtfcdJZKxVjWBg=="
   },
   "macos": {
     "versionCode": 55,
@@ -90,5 +87,5 @@
     "signature": "a/f4pKQdg7324aGI3/zTVFMxXRsnafmRvQvuXHLGH9m7bEM4jdaogSPDKRN8JuLCppINdqrSdtv8I54t4KGqAg=="
   },
   "signatureAlg": "ed25519",
-  "signature": "vRXkQ8S2HU5SIIC7UMl3NkskA5ej+CpHQZSm1W1bihXRHXE5vbOsUT7OHiyJ97Z2UpEkPcKQXSExHKipMU7ZAg=="
+  "signature": "nlxvB6vgLb6A06imMVQ5nJLfu/XNPdeU0JO4av1Ytn+nk4FBWWNrHMEPdFXuHLxrP9dYS6we3gkdz9Z8PVOcAw=="
 }
