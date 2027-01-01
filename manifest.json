@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T20:51:29.416Z",
+  "updatedAt": "2027-01-01T20:58:55.069Z",
   "android": {
     "versionCode": 20124,
     "versionName": "2.1.24",
@@ -46,46 +46,46 @@
     "signature": "Kxag/lH54nxBFBQo+GRUs9l6owLuQPoTaM5Ncq/MJFLSdy6nLqd1e8Xh07MS5gO3kM/GS2T9t9YdFVDCsG1RDg=="
   },
   "linux": {
-    "versionCode": 54,
-    "versionName": "1.5.42",
-    "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.42-amd64.deb?v=54",
-    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/linux-v1.5.42/SelykVPN-Setup-1.5.42-amd64.deb",
-    "sha256": "f3e6105e951bdb797e3c44047cccc6d84e1cf0809f19cf590f5aaff1209133f3",
-    "rpmUrl": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.42-x86_64.rpm?v=54",
-    "rpmFallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/linux-v1.5.42/SelykVPN-Setup-1.5.42-x86_64.rpm",
-    "rpmSha256": "0b45043411cc9e7f84b4f2dfbdad0698f37e07b0df1cd50b05e2cf247669e20d",
-    "tarUrl": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Linux-1.5.42-amd64.tar.gz?v=54",
-    "tarFallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/linux-v1.5.42/SelykVPN-Linux-1.5.42-amd64.tar.gz",
-    "tarSha256": "285fa45a3a9d381db3b5cf748642b89fbb3f62bc00090ed40c4781e0ecc3d208",
+    "versionCode": 55,
+    "versionName": "1.5.43",
+    "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.43-amd64.deb?v=55",
+    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/linux-v1.5.43/SelykVPN-Setup-1.5.43-amd64.deb",
+    "sha256": "fc405a9d4b4942b01741860375e308302a37e4faa8130f3478d340c151aad5fe",
+    "rpmUrl": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.43-x86_64.rpm?v=55",
+    "rpmFallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/linux-v1.5.43/SelykVPN-Setup-1.5.43-x86_64.rpm",
+    "rpmSha256": "a533cbb22501d204ddbb1dcf51bf54f776f4b01982d41568df9b4e3e92e7d145",
+    "tarUrl": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Linux-1.5.43-amd64.tar.gz?v=55",
+    "tarFallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/linux-v1.5.43/SelykVPN-Linux-1.5.43-amd64.tar.gz",
+    "tarSha256": "4517abc52a3e42592a98c1d20ba015f44705cdab1f5e512c0f9c7d101a8d41f4",
     "archUrls": {
       "amd64": {
-        "deb": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.42-amd64.deb?v=54",
-        "rpm": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.42-x86_64.rpm?v=54",
-        "tar": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Linux-1.5.42-amd64.tar.gz?v=54"
+        "deb": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.43-amd64.deb?v=55",
+        "rpm": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.43-x86_64.rpm?v=55",
+        "tar": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Linux-1.5.43-amd64.tar.gz?v=55"
       },
       "arm64": {
-        "deb": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.42-arm64.deb?v=54",
-        "rpm": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.42-aarch64.rpm?v=54",
-        "tar": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Linux-1.5.42-arm64.tar.gz?v=54"
+        "deb": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.43-arm64.deb?v=55",
+        "rpm": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.43-aarch64.rpm?v=55",
+        "tar": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Linux-1.5.43-arm64.tar.gz?v=55"
       }
     },
     "archSha256": {
       "amd64": {
-        "deb": "f3e6105e951bdb797e3c44047cccc6d84e1cf0809f19cf590f5aaff1209133f3",
-        "rpm": "0b45043411cc9e7f84b4f2dfbdad0698f37e07b0df1cd50b05e2cf247669e20d",
-        "tar": "285fa45a3a9d381db3b5cf748642b89fbb3f62bc00090ed40c4781e0ecc3d208"
+        "deb": "fc405a9d4b4942b01741860375e308302a37e4faa8130f3478d340c151aad5fe",
+        "rpm": "a533cbb22501d204ddbb1dcf51bf54f776f4b01982d41568df9b4e3e92e7d145",
+        "tar": "4517abc52a3e42592a98c1d20ba015f44705cdab1f5e512c0f9c7d101a8d41f4"
       },
       "arm64": {
-        "deb": "721c39abd27c29a284b2f695252d478991231a6b06bc6a8d271921c710e933e9",
-        "rpm": "f75d32112450d2f1b82bf183fb720b09e1ea4170d7066b5476b6d60a83186d48",
-        "tar": "f6097b53ea8eb65d8b2048d04c1080091aee5d0a60789751130cda32ca205076"
+        "deb": "c8d1d9aa351f053cd584349177be9da06704df056670da3fd7a1bdf2a4f71ec9",
+        "rpm": "972563b6828ed9af105fe43b9c6ed815f9c2ad56b204dacc5795420229e1fdb7",
+        "tar": "53602478462d1d4e71487083f4195357e770692dd6dcb7c8f4f33aa2ff4af270"
       }
     },
-    "changelog": "Обновление 1.5.42 для Linux (amd64 / arm64: .deb, .rpm, .tar.gz): устойчивость при 403, проверка подписи геоданных, фиксы IPC, очистка предупреждений интерфейса.",
+    "changelog": "Обновление 1.5.43 для Linux (amd64 / arm64: .deb, .rpm, .tar.gz).",
     "signatureAlg": "ed25519",
     "signatureVersion": 2,
-    "signature": "a/f4pKQdg7324aGI3/zTVFMxXRsnafmRvQvuXHLGH9m7bEM4jdaogSPDKRN8JuLCppINdqrSdtv8I54t4KGqAg=="
+    "signature": "UhvCsEpKO8Yf4IiLGVwGZthJyUJZdlIvmylxNW4qUoZGvBE/tUe/KqZHJwwdSWBIGVTsMO5+PPEqttvtczedCg=="
   },
   "signatureAlg": "ed25519",
-  "signature": "nlxvB6vgLb6A06imMVQ5nJLfu/XNPdeU0JO4av1Ytn+nk4FBWWNrHMEPdFXuHLxrP9dYS6we3gkdz9Z8PVOcAw=="
+  "signature": "7hFWUVRl6mEmvtbcOXpGv0le38yD2f35h13WFTHJojA5hKutC3eoJI5v7X36+LyYhLEf24cvUoAWLy3Z7YcLDg=="
 }
