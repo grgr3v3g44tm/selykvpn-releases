@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T20:58:55.069Z",
+  "updatedAt": "2027-01-02T00:09:46.182Z",
   "android": {
     "versionCode": 20124,
     "versionName": "2.1.24",
@@ -24,15 +24,15 @@
     "signature": "CoH6vmcpOxRxqb74eT+gl4YIn1a3X6uTb3/x2ov72kT9hmpHWOB6wUCKHehl8rxM6MHdqsKVAtfcdJZKxVjWBg=="
   },
   "macos": {
-    "versionCode": 55,
-    "versionName": "1.5.43",
-    "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.43.pkg?v=55",
-    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/macos-v1.5.43/SelykVPN-Setup-1.5.43.pkg",
-    "sha256": "0ef21b83bb7d20355d72f05648dd4f5eaa5e2dd01fb02faf72a3871c9e4ee535",
-    "changelog": "Обновление 1.5.43 для macOS (Universal: Apple Silicon и Intel).",
+    "versionCode": 56,
+    "versionName": "1.5.44",
+    "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.44.pkg?v=56",
+    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/macos-v1.5.44/SelykVPN-Setup-1.5.44.pkg",
+    "sha256": "09a6843b3bc416464e3ca6dd2bfe83ddc6960c0d016ab8886b6c7d1a2e58797d",
+    "changelog": "Обновление 1.5.44 для macOS (Universal: Apple Silicon и Intel).",
     "signatureAlg": "ed25519",
     "signatureVersion": 2,
-    "signature": "VqdKBocouaM+9S7LFe0ZWz0uNTJE48zUarDFsqlSBYSdT7lxKfBj8X655YkAmai5HEi1D/eYjciC5R9YA+P1DQ=="
+    "signature": "BCsiG83P57xfGmpx02WXMdLbjruvgiKAwscxRx73gWZL07p1jQrGdCzLYugaH8W6v1Pnn0nxLQP9/15+JmnGCA=="
   },
   "windows": {
     "versionCode": 55,
@@ -87,5 +87,5 @@
     "signature": "UhvCsEpKO8Yf4IiLGVwGZthJyUJZdlIvmylxNW4qUoZGvBE/tUe/KqZHJwwdSWBIGVTsMO5+PPEqttvtczedCg=="
   },
   "signatureAlg": "ed25519",
-  "signature": "7hFWUVRl6mEmvtbcOXpGv0le38yD2f35h13WFTHJojA5hKutC3eoJI5v7X36+LyYhLEf24cvUoAWLy3Z7YcLDg=="
+  "signature": "eC24vbqlodT+TclKrSVuFD0kjM+Km2OSeIPGd3jRVGrnRe1JV11/v2b0h4bAqYQTdrDouZIIwQwvho2ny1LoBw=="
 }
