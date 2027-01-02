@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T00:09:46.182Z",
+  "updatedAt": "2027-01-02T00:19:05.679Z",
   "android": {
     "versionCode": 20124,
     "versionName": "2.1.24",
@@ -35,15 +35,15 @@
     "signature": "BCsiG83P57xfGmpx02WXMdLbjruvgiKAwscxRx73gWZL07p1jQrGdCzLYugaH8W6v1Pnn0nxLQP9/15+JmnGCA=="
   },
   "windows": {
-    "versionCode": 55,
-    "versionName": "1.5.43",
-    "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.43.exe?v=55",
-    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/windows-v1.5.43/SelykVPN-Setup-1.5.43.exe",
-    "sha256": "be294ee898fce5e821100f2af318c2d09426aeaa317bf66f434f702aff79cfd4",
-    "changelog": "Обновление 1.5.43 для Windows 10/11 (x64).",
+    "versionCode": 56,
+    "versionName": "1.5.44",
+    "url": "https://cdn-1.selykvpn.xyz/apps/SelykVPN-Setup-1.5.44.exe?v=56",
+    "fallbackUrl": "https://github.com/grgr3v3g44tm/selykvpn-releases/releases/download/windows-v1.5.44/SelykVPN-Setup-1.5.44.exe",
+    "sha256": "41fe017ac18cde1f181f26cdb194b9f1b94c6c7aebb522185e41222fc84db1bb",
+    "changelog": "Обновление 1.5.44 для Windows 10/11 (x64).",
     "signatureAlg": "ed25519",
     "signatureVersion": 2,
-    "signature": "Kxag/lH54nxBFBQo+GRUs9l6owLuQPoTaM5Ncq/MJFLSdy6nLqd1e8Xh07MS5gO3kM/GS2T9t9YdFVDCsG1RDg=="
+    "signature": "UY289HeSFbV31MxxK2R2Wde1Pu2FH+6dHbUou7UFAZP8MEk0/tTjHtfwnbnOAtfN3g7kFuB2Xnv4t+gKcJ+jBA=="
   },
   "linux": {
     "versionCode": 55,
@@ -87,5 +87,5 @@
     "signature": "UhvCsEpKO8Yf4IiLGVwGZthJyUJZdlIvmylxNW4qUoZGvBE/tUe/KqZHJwwdSWBIGVTsMO5+PPEqttvtczedCg=="
   },
   "signatureAlg": "ed25519",
-  "signature": "eC24vbqlodT+TclKrSVuFD0kjM+Km2OSeIPGd3jRVGrnRe1JV11/v2b0h4bAqYQTdrDouZIIwQwvho2ny1LoBw=="
+  "signature": "4ksbj2B1gxFZqPKgCe0YtiymG2LagRKWykfvkRju1Xc+ro0Bmm9nnq1AcQtFYSprgAGjYg+psdWUN2tDGJNaCg=="
 }
